@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shawon ❤️ Orfa Forever</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:'Poppins',sans-serif;
+ color:white;
+ text-align:center;
+ background:#160b35;
+ overflow-x:hidden;
+}
+header{padding:20px 10px}
+.logo{
+ font-family:'Pacifico',cursive;
+ font-size:32px;
+ color:#ffb2e0;
+ text-shadow:0 0 15px #ff36a8;
+}
+.page{
+ display:none;
+ min-height:85vh;
+ padding:25px 12px 40px;
+}
+.page.active{display:block}
+
+/* FULL COLOURFUL PAGE BACKGROUNDS */
+#login{background:linear-gradient(135deg,#ff006e,#8338ec,#3a86ff)}
+#home{background:linear-gradient(135deg,#ff006e,#9d4edd,#3a86ff,#00c9a7)}
+#letter{background:linear-gradient(135deg,#ff416c,#ff4b2b,#ff9a44)}
+#garden{background:linear-gradient(135deg,#11998e,#38ef7d,#00c9ff)}
+#memories{background:linear-gradient(135deg,#654ea3,#da98b4,#ff6ec4)}
+#gift{background:linear-gradient(135deg,#f7971e,#ff416c,#8338ec)}
+#promise{background:linear-gradient(135deg,#396afc,#a044ff,#e040fb)}
+#proposal{background:linear-gradient(135deg,#fc466b,#3f5efb,#c471ed)}
+#celebration{background:linear-gradient(135deg,#f9d423,#ff4e50,#da22ff,#00c9ff)}
+
+.card{
+ max-width:520px;
+ width:94%;
+ margin:15px auto;
+ padding:25px 18px;
+ border-radius:28px;
+ background:rgba(30,10,55,.36);
+ border:2px solid rgba(255,255,255,.65);
+ backdrop-filter:blur(12px);
+ box-shadow:0 10px 35px #16052c66;
+}
+h1{
+ font-family:'Pacifico',cursive;
+ font-size:clamp(28px,7vw,42px);
+ text-shadow:0 3px 12px #0005;
+}
+h2{font-size:24px}
+p{font-size:16px;line-height:1.9;font-weight:500}
+button{
+ border:2px solid white;
+ border-radius:30px;
+ padding:12px 21px;
+ margin:7px;
+ background:linear-gradient(90deg,#ff168a,#a300ff,#008cff);
+ color:white;
+ font-size:15px;
+ font-weight:700;
+ font-family:'Poppins',sans-serif;
+ box-shadow:0 0 18px #ff66c4;
+ cursor:pointer;
+}
+button:active{transform:scale(.95)}
+input{
+ width:85%;max-width:280px;
+ padding:13px;border-radius:25px;
+ border:2px solid white;
+ font-size:16px;text-align:center;
+}
+img{
+ width:100%;max-width:340px;
+ border-radius:22px;
+ border:3px solid white;
+ box-shadow:0 0 20px #ffb2e0;
+ margin:10px auto;
+}
+.gallery{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:10px;
+}
+.gallery img{
+ height:175px;
+ object-fit:cover;
+ margin:0;
+}
+.heart{
+ position:fixed;
+ z-index:5;
+ pointer-events:none;
+ animation:float 7s linear infinite;
+}
+@keyframes float{
+ 0%{transform:translateY(100vh) rotate(0deg);opacity:0}
+ 20%{opacity:.9}
+ 100%{transform:translateY(-10vh) rotate(360deg);opacity:0}
+}
+<p>Our Little World Of Love ✨</p>
+</header>
+
+<audio id="ourSong" src="song.mp3" preload="auto"></audio><section id="login" class="page active">
+</div>
+
+
+<div class="card">
+<h1>Welcome Dear Orfa 💖</h1>
+<p>A Special World Has Been Created Just For You.</p>
+<p>Enter Our Secret Password 🔐</p>
+<input id="password" type="password" placeholder="Secret Pa>
+<br>
+<button onclick="login()">Unlock My World ❤️</button>
+<p id="error"></p>
+</div>
+</section>
+
+<section id="home" class="page">
+
+^G Help     ^O Write Out^F Where Is ^K Cutfooter{padding:20px;color:#ffd5ed}
+</style>
+</head>
+
+<body>
+<header>
+<div class="logo">Shawon ❤️ Orfa</div>
+<p>Our Little World Of Love ✨</p>
+</header>
+
+</div>
+
+
+<div class="card">
+<h1>Welcome Dear Orfa 💖</h1>
+<p>A Special World Has Been Created Just For You.</p>
+<p>Enter Our Secret Password 🔐</p>
+<input id="password" type="password" placeholder="Secret Password">
+<br>
+<button onclick="login()">Unlock My World ❤️</button>
+<p id="error"></p>
+</div>
+</section>
+
+<section id="home" class="page">
+<div class="card">
+<h1>Hello My Dear Orfa 🌸</h1>
+<img src="orfa.jpg" alt="Orfa">
+<h2>You Are My Favourite Story ❤️</h2>
+<p>Your Smile Is So Sweet. Your Voice Is So Beautiful.</p>
+<p>You Are Truly Amazing, Dear! ✨</p>
+<button onclick="go('letter')">💌 Secret Love Letter</button>
+<button onclick="go('garden')">🌸 Magical Heart Garden</button>
+<button onclick="go('memories')">📸 Our Memories</button>
+<button onclick="go('gift')">🎁 Mystery Gift</button>
+<button onclick="go('promise')">🌙 My Promise</button>
+<button onclick="go('proposal')">💍 Final Surprise</button>
+</div>
+</section>
+
+<section id="letter" class="page">
+<div class="card">
+<h1>My Love Letter 💌</h1>
+<p>Dear Orfa,</p>
+<p>You Make My Ordinary Days Feel Special.</p>
+<p>Your Smile Is My Favourite View, And Your Voice Is My Favourite Sound.</p>
+<p>Every Little Conversation With You Becomes A Beautiful Memory.</p>
+<p>Distance Cannot Change The Respect And Care I Have For You.</p>
+<p>I Hope We Keep Growing, Learning And Making Beautiful Memories Together.</p>
+<h2>Love You So Much Dear! ❤️</h2>
+<p>Forever Yours,<br>Shawon 🌹</p>
+<button onclick="go('home')">Back To Home ❤️</button>
+</div>
+</section>
+
+<section id="garden" class="page">
+<div class="card">
+<h1>Our Magical Garden 🌸</h1>
+<p>Welcome To Our Little Garden Of Happiness!</p>
+<div style="font-size:45px;line-height:1.9">
+🌸 ❤️ 🌷 💖 🌹<br>
+💕 🌺 💗 🌼 💞<br>
+🌻 💓 🌸 🌷 ❤️
+</div>
+<h2>Keep Smiling, Dear! ✨</h2>
+<p>May Our Story Always Bloom With Kindness And Happiness.</p>
+<button onclick="go('home')">Back To Home ❤️</button>
+</div>
+</section>
+
+<section id="memories" class="page">
+<div class="card">
+<h1>Our Beautiful Memories 📸</h1>
+<p>Every Picture Holds A Little Piece Of Our Story.</p>
+<div class="gallery">
+<img src="memory1.jpg" alt="Memory 1">
+<img src="memory2.jpg" alt="Memory 2">
+<img src="memory3.png" alt="Memory 3">
+<img src="memory4.jpg" alt="Memory 4">
+</div>
+<h2>Little Moments, Big Memories 💗</h2>
+<button onclick="go('home')">Back To Home ❤️</button>
+</div>
+</section>
+
+<section id="gift" class="page">
+<div class="card">
+<h1>A Mystery Gift For You 🎁</h1>
+<p>Are You Ready For Your Special Surprise?</p>
+<button onclick="document.getElementById('giftText').style.display='block'">Open Your Gift 🎀</button>
+<div id="giftText" style="display:none">
+<h1>💝</h1>
+<h2>My Special Gift Is My Promise!</h2>
+<p>I Want To Share More Smiles, Memories And Happy Moments With You.</p>
+<p>You Deserve Respect, Care And Happiness. ❤️</p>
+</div>
+<button onclick="go('home')">Back To Home ❤️</button>
+</div>
+</section>
+
+<section id="promise" class="page">
+<div class="card">
+<h1>My Promises To You 🌙</h1>
+<p>❤️ I Promise To Respect Your Feelings.</p>
+<p>🌸 I Promise To Listen To You.</p>
+<p>💗 I Promise To Support Your Dreams.</p>
+<p>🌷 I Promise To Be Honest With You.</p>
+<p>✨ I Promise To Respect Your Choices.</p>
+<h2>Always Choose Kindness ❤️</h2>
+<button onclick="go('home')">Back To Home</button>
+</div>
+</section>
+
+<section id="proposal" class="page">
+<div class="card">
+<h1>Will You Marry Me, Orfa? 💍</h1>
+<img src="shawon.jpg" alt="Shawon">
+<p>Dear Orfa,</p>
+<p>Would You Like To Imagine A Beautiful Future Together With Me?</p>
+<p>Your Feelings And Your Answer Will Always Matter. ❤️</p>
+<button onclick="go('celebration')">YES! ❤️</button>
+<button onclick="document.getElementById('noText').style.display='block'">I Need Time 🌸</button>
+<p id="noText" style="display:none">Of Course, Take Your Time. I Respect Your Choice. 💗</p>
+</div>
+</section>
+
+<section id="celebration" class="page">
+<div class="card">
+<h1>Our Special Celebration! 🎉</h1>
+<div style="font-size:55px">💖 💍 🌸</div>
+<p>Thank You For Sharing This Beautiful Moment!</p>
+<p>May Our Story Be Full Of Trust, Respect And Happiness.</p>
+<h2>Love You Dear! ❤️</h2>
+<button onclick="go('home')">Back To Our World</button>
+</div>
+</section>
+
+<footer>Made With ❤️ By Shawon For Orfa</footer>
+
+<script>
+function go(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ window.scrollTo(0,0);
+}
+
+function login(){
+ if(document.getElementById('password').value==='orfa1'){
+  go('home');
+
+  const song=document.getElementById('ourSong');
+
+  if(song){
+   song.loop=true;
+   song.volume=0;
+
+   song.play().then(()=>{
+    let v=0;
+    const fade=setInterval(()=>{
+     v=Math.min(v+0.05,1);
+     song.volume=v;
+     if(v>=1) clearInterval(fade);
+    },200);
+   }).catch(()=>{});
+  }
+
+ }else{
+  document.getElementById('error').innerText='Wrong Password';
+ }
+}
+for(let i=0;i<18;i++){
+ let h=document.createElement('div');
+ h.className='heart';
+ h.innerText=['❤️','💕','🌸','💗','✨'][i%5];
+ h.style.left=Math.random()*100+'%';
+ h.style.animationDelay=Math.random()*7+'s';
+ h.style.animationDuration=(4+Math.random()*6)+'s';
+ document.body.appendChild(h);
+}
+</script>
+</body>
+<script>
+</script></html>

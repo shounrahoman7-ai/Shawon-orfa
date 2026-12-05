@@ -1,0 +1,194 @@
+pkg update -y pkg install nano -y mkdir -p 
+~/shawon-orfa cd ~/shawon-orfa nano 
+index.htmltermux-setup-storage pkg update -y pkg 
+install nano -y mkdir -p ~/shawon-orfa cd 
+~/shawon-orfa nano index.htmltermux-setup-storage 
+pkg update -y pkg install nano -y mkdir -p 
+~/shawon-orfa cd ~/shawon-orfa
+nano index.html<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shawon ❤️ Orfa</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:15px;
+ background-color:#fff8fb;
+ background-image:linear-gradient(#f1dfe8 1px,transparent 1px),
+ linear-gradient(90deg,#f1dfe8 1px,transparent 1px);
+ background-size:22px 22px;
+ font-family:Georgia,serif;color:#87536b;
+ text-align:center;
+}
+.card{
+ max-width:600px;margin:35px auto;
+ padding:30px 15px;background:#fff;
+ border-radius:22px;
+ box-shadow:0 8px 30px #e8b6cc66;
+}
+h1,h2{color:#d66c98}
+.photo{
+ display:flex;justify-content:center;
+ gap:18px;flex-wrap:wrap;margin:30px 0;
+}
+.photo img{
+ width:125px;height:155px;object-fit:cover;
+ border:5px solid white;outline:2px dashed pink;
+ border-radius:18px;box-shadow:0 5px 15px #ddd;
+}
+input{
+ padding:14px;border:2px solid pink;
+ border-radius:12px;font-size:17px;
+ text-align:center;width:85%;max-width:280px;
+}
+button{
+ background:#e985aa;color:white;border:0;
+ padding:13px 24px;border-radius:20px;
+ font-size:16px;margin:12px;cursor:pointer;
+}
+.hidden{display:none}
+.flower{font-size:75px;margin:25px}
+.cat{font-size:85px}
+.message{
+ font-size:25px;color:#d65c91;
+ margin:35px 5px;min-height:65px;
+ animation:show 1s;
+}
+@keyframes show{
+ from{opacity:0;transform:translateY(15px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.scene{
+ display:flex;justify-content:center;
+ align-items:center;gap:15px;flex-wrap:wrap;
+ margin:35px 0;
+}
+.person{font-size:65px}
+.name{font-size:17px;color:#bd6490}
+.heart{
+ position:fixed;bottom:-30px;
+ animation:up 5s linear;pointer-events:none;
+}
+@keyframes up{
+ to{transform:translateY(-110vh);opacity:0}
+}
+</style>
+</head>
+<body>
+
+<div class="card" id="login">
+<h1>♡ Our Secret World ♡</h1>
+<p>Enter Our Secret Password</p>
+
+<div class="photo">
+<img src="shawon.jpg" alt="Shawon">
+<img src="orfa.jpg" alt="Orfa">
+</div>
+
+<input id="password" type="password"
+placeholder="Secret Password">
+
+<br>
+<button onclick="unlock()">Unlock My Heart ❤️</button>
+<p id="error"></p>
+<p>Made with Love by Shawon ♡</p>
+</div>
+
+<div class="card hidden" id="page1">
+<h1>Welcome Orfa ❤️</h1>
+<h2>Your Favorite Flowers</h2>
+<div class="cat">🐱</div>
+<div class="flower">🌷🌷🌷</div>
+<p class="message">This little world is only for you, Dear!</p>
+<button onclick="next('page2')">Next Surprise 💗</button>
+</div>
+
+<div class="card hidden" id="page2">
+<h1>For My Beautiful Orfa 💌</h1>
+<div class="flower">💝</div>
+<div class="message" id="msg">
+I Love You So Much Dear ❤️
+</div>
+<button onclick="nextMessage()">Open Next Surprise</button>
+</div>
+
+<div class="card hidden" id="page3">
+<h1>A Special Proposal 💍</h1>
+<div class="scene">
+<div>
+<div class="person">🧎🏻‍♂️</div>
+<div class="name">SHAWON</div>
+</div>
+<div class="person">🌹</div>
+<div>
+<div class="person">👸🏻</div>
+<div class="name">ORFA</div>
+</div>
+</div>
+<h2>Will You Stay In My Little World? ❤️</h2>
+<button onclick="finalLove()">YES ❤️</button>
+<p id="final"></p>
+</div>
+
+<script>
+const PASSWORD="shawon+orfa";
+
+function unlock(){
+ if(document.getElementById("password").value===PASSWORD){
+  next("page1");
+  setInterval(hearts,700);
+ }else{
+  document.getElementById("error").innerText=
+  "Wrong Password! Try Again ❤️";
+ }
+}
+
+function next(id){
+ document.querySelectorAll(".card").forEach(
+  x=>x.classList.add("hidden")
+ );
+ document.getElementById(id).classList.remove("hidden");
+ window.scrollTo(0,0);
+}
+
+const messages=[
+ "Orfa, I Love You So Much Dear ❤️",
+ "Ummmah 😘💋",
+ "Tumi amar onek special ekjon 💗",
+ "Tumi amake chere jeo na kokhono, Dear 🥺",
+ "Tomar hasi amar sobcheye priyo 🌷",
+ "Always Stay Happy, My Dear ❤️",
+ "Forever Shawon + Orfa ♾️"
+];
+
+let i=0;
+
+function nextMessage(){
+ if(i<messages.length){
+  document.getElementById("msg").innerText=messages[i++];
+ }else{
+  next("page3");
+ }
+}
+
+function hearts(){
+ let h=document.createElement("div");
+ h.className="heart";
+ h.innerText="💗";
+ h.style.left=Math.random()*100+"%";
+ h.style.fontSize="25px";
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),5000);
+}
+
+function finalLove(){
+ document.getElementById("final").innerText=
+ "Forever Together Shawon ❤️ Orfa";
+ for(let j=0;j<20;j++)hearts();
+}
+</script>
+</body>
+</html>0
+
