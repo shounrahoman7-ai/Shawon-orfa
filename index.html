@@ -157,107 +157,6 @@ header{
 @keyframes captionGlow{
   from{box-shadow:0 0 8px #ff75bd}
   to{box-shadow:0 0 22px #bd78ff}
-}/* BALLOON SURPRISE PAGE */
-#balloonPage{
- background:linear-gradient(135deg,#ffb6dc,#d9b5ff,#a9eaff,#fff0a8);
- min-height:100vh;text-align:center;padding:30px 15px;
-}
-#balloonPage .surprise-card{
- max-width:600px;margin:20px auto;padding:25px 15px;
- border-radius:30px;background:#ffffffcc;
- border:3px solid white;box-shadow:0 0 30px #ff70bd;
-}
-#balloonPage h1{color:#ed3999;text-shadow:0 0 15px #ff9bd2}
-#balloonPage .balloons{
- display:flex;justify-content:center;gap:18px;
- flex-wrap:wrap;margin:35px auto;
-}
-#balloonPage .balloon{
- width:90px;height:115px;border:0;border-radius:50% 50% 45% 45%;
- font-size:45px;margin:8px;
- animation:balloonFloat 2s ease-in-out infinite alternate;
-}
-#balloonPage .balloon:nth-child(1){background:linear-gradient(#ff69b4,#ffb6dc)}
-#balloonPage .balloon:nth-child(2){background:linear-gradient(#a66bff,#d9b5ff)}
-#balloonPage .balloon:nth-child(3){background:linear-gradient(#42cfff,#a9eaff)}
-@keyframes balloonFloat{
- from{transform:translateY(0) rotate(-4deg)}
- to{transform:translateY(-15px) rotate(4deg)}
-}
-#balloonPage .balloon.popped{
- animation:popBalloon .35s forwards;pointer-events:none;
-}
-@keyframes popBalloon{
- to{transform:scale(1.7);opacity:0}
-}
-#balloonMessage{
- min-height:65px;color:#d52c89;font-weight:bold;font-size:19px;
- padding:12px;
-}
-#balloonNext{display:none}
-
-/* MIDNIGHT ENVELOPE PAGE */
-#envelopePage{
- min-height:100vh;text-align:center;padding:30px 15px;
- background:radial-gradient(circle at top,#493078,#17132f 55%,#080817);
- color:#fff0d2;
-}
-#envelopePage .envelope-card{
- max-width:600px;margin:25px auto;padding:28px 18px;
- border:2px solid #f5d58b;border-radius:28px;
- background:linear-gradient(145deg,#28204b,#15142f);
- box-shadow:0 0 25px #b58aff88,0 0 45px #e8c46a44;
-}
-#envelopePage h1{color:#ffe1a0;text-shadow:0 0 15px #d8a84f}
-#envelopePage p{color:#f7e9ff}
-#envelopePage .envelope{
- width:220px;height:145px;margin:35px auto;
- position:relative;cursor:pointer;
- background:linear-gradient(145deg,#ffb7d9,#e875ae);
- border:3px solid #ffe3ad;border-radius:12px;
- box-shadow:0 0 25px #ffb6dc88;
- display:flex;align-items:center;justify-content:center;
- font-size:55px;
-}
-#envelopePage .envelope:before{
- content:"";position:absolute;top:0;left:0;width:0;height:0;
- border-left:107px solid transparent;border-right:107px solid transparent;
- border-top:80px solid #ffdaeb;
- filter:drop-shadow(0 3px 3px #a83b75);
-}
-#envelopePage .letter-content{
- display:none;text-align:left;margin-top:25px;padding:22px;
- border-radius:20px;border:1px solid #f5d58b;
- background:linear-gradient(135deg,#fff0d5,#f5d8ff);
- color:#493078;box-shadow:0 0 22px #d8a84f66;
-}
-#envelopePage .letter-content p{color:#493078}
-#envelopePage .letter-content h2{color:#a34c91}
-#envelopePage button{
- background:linear-gradient(90deg,#e6b85c,#f18abb,#a77aff);
- color:#241b3c;
-}
-
-
-/* Bengali balloon pop animation */
-#balloonPage{position:relative;overflow:hidden}
-#balloonPage .balloon-pop-message{
- position:fixed;z-index:9999;width:250px;max-width:80vw;
- padding:14px;border-radius:22px;
- background:linear-gradient(135deg,#fff,#ffe0f2,#e8dcff);
- color:#b52b83;font-size:17px;font-weight:bold;
- text-align:center;border:2px solid white;
- box-shadow:0 0 22px #ff70bd;pointer-events:none;
- animation:bengaliMessagePop 2.8s ease forwards;
-}
-@keyframes bengaliMessagePop{
- 0%{opacity:0;transform:scale(.2) translateY(25px)}
- 15%{opacity:1;transform:scale(1.12)}
- 25%{transform:scale(1)}
- 75%{opacity:1;transform:translateY(-25px)}
- 100%{opacity:0;transform:translateY(-55px) scale(.85)}
-}
-\n
 /* PREMIUM HOME PAGE ONLY */
 #home{
  position:relative;
@@ -390,6 +289,136 @@ header{
 @keyframes confettiFall{to{transform:translate(var(--drift),105vh) rotate(900deg);opacity:0}}
 .burst-heart{position:fixed;z-index:9998;pointer-events:none;animation:heartBurst 1.8s ease-out forwards}
 @keyframes heartBurst{to{transform:translate(var(--x),var(--y)) scale(.2) rotate(360deg);opacity:0}}
+
+/* LIQUID GLASS ICONS */
+.mini-player button,.heart-explosion-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid #ffffff99;box-shadow:0 8px 25px #a34dff55,inset 0 1px 8px #ffffff88}
+.liquid-icon{width:34px;height:34px;min-width:34px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:linear-gradient(135deg,#ffffff80,#ffffff20);border:1px solid #ffffffbb;box-shadow:0 0 15px #ffffff88,inset 0 1px 5px #ffffffaa;font-size:17px;animation:liquidFloat 2.5s ease-in-out infinite}
+@keyframes liquidFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-4px) scale(1.08)}}
+
+
+/* PREMIUM LIQUID MUSIC PLAYER */
+.premium-player{max-width:440px;margin:25px auto;padding:25px 16px!important;border:1px solid #ffffffbb;border-radius:28px!important;background:linear-gradient(145deg,#fff0f8dd,#eee5ffdd,#e1f5ffdd)!important;box-shadow:0 15px 40px #a66bff30,inset 0 1px 12px #ffffffcc;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.album-art{width:145px;height:145px;margin:12px auto 18px;border-radius:28px;display:flex;align-items:center;justify-content:center;position:relative;font-size:65px;color:white;background:linear-gradient(135deg,#ff83bd,#a78bfa,#69c8ed);box-shadow:0 12px 30px #a66bff55,inset 0 1px 10px #ffffffaa;animation:albumFloat 4s ease-in-out infinite}
+.album-art span{position:absolute;right:12px;bottom:8px;font-size:30px}
+@keyframes albumFloat{50%{transform:translateY(-5px) rotate(2deg)}}
+.player-kicker{font-size:10px;letter-spacing:3px;font-weight:bold;color:#a16bc4}
+#trackTitle{margin:8px 0;color:#774c9b}
+#trackSubtitle{font-size:12px;color:#927ba5}
+.music-visualizer{height:42px;display:flex;align-items:center;justify-content:center;gap:5px;margin:16px auto}
+.music-visualizer i{width:5px;height:10px;border-radius:8px;background:linear-gradient(#ff65ad,#9d79ef);animation:visualWave .8s ease-in-out infinite alternate}
+.music-visualizer i:nth-child(2n){animation-delay:.2s}.music-visualizer i:nth-child(3n){animation-delay:.4s}
+@keyframes visualWave{to{height:34px}}
+.player-controls{display:flex;align-items:center;justify-content:center;gap:25px}
+.player-controls button,.track-picker button{border:1px solid #ffffffdd;border-radius:50%;background:#ffffff88;color:#9159bd;padding:12px 16px;box-shadow:0 5px 16px #a66bff25;backdrop-filter:blur(12px);font-size:19px}
+.player-controls .main-play{width:62px;height:62px;background:linear-gradient(135deg,#ff69ac,#a66bff);color:white;font-size:25px;box-shadow:0 8px 22px #a66bff66}
+.track-picker{display:flex;justify-content:center;gap:10px;margin:18px auto 8px}
+.track-picker button{border-radius:22px;font-size:12px;padding:10px 15px}
+#musicStatus{font-size:12px;color:#9568ae;margin-top:12px}
+.premium-player button:active{transform:scale(.94)}
+@media(prefers-reduced-motion:reduce){.album-art,.music-visualizer i{animation:none}}
+
+
+/* DARK COSMIC UNIVERSE */
+#universe{background:radial-gradient(ellipse at 50% 15%,#171044 0%,#090817 48%,#020207 100%);padding:18px 10px;min-height:100vh}
+.universe-sky{position:relative;overflow:hidden;max-width:650px;margin:auto;padding:35px 18px;border:1px solid #8170ff44;border-radius:28px;text-align:center;color:#eeeaff;background:radial-gradient(circle at 50% 5%,#5738a633,transparent 35%),linear-gradient(145deg,#111020,#080811 70%,#101026);box-shadow:0 0 35px #5738a622,inset 0 0 35px #4433aa18}
+.universe-moon{font-size:75px;filter:drop-shadow(0 0 18px #a99aff);animation:moonFloat 5s ease-in-out infinite}
+@keyframes moonFloat{50%{transform:translateY(-8px)}}
+.universe-label{font-size:10px;letter-spacing:5px;color:#9e91ff;margin:15px 0}
+.universe-sky h1{font-size:29px;color:#eeeaff;text-shadow:0 0 18px #7965ff;margin:15px 0}
+.universe-sky h2{font-size:21px;letter-spacing:3px;margin:22px 0;color:#d9d5ff;text-shadow:0 0 15px #735cff}
+.universe-sky h2 span{color:#a88cff}
+.universe-sky>p{color:#aaa6ca}
+.constellation{display:flex;align-items:center;justify-content:center;gap:13px;margin:28px auto;color:#b5a4ff;text-shadow:0 0 12px #8c6cff;font-size:25px}
+.constellation i{width:42px;height:1px;background:linear-gradient(90deg,#7c6aff,#54caff);box-shadow:0 0 10px #8c6cff}
+.universe-stars{margin:28px auto;color:#b8a8ff;font-size:24px;text-shadow:0 0 15px #8d72ff;animation:starGlow 2.5s ease-in-out infinite alternate}
+@keyframes starGlow{to{opacity:.5;text-shadow:0 0 25px #58baff}}
+.universe-note{margin:25px 0!important;font-size:13px;color:#bcb4e8!important}
+.universe-sky button{padding:13px 25px;border:1px solid #8b79ff88;border-radius:24px;color:#eeeaff;background:linear-gradient(120deg,#39266e,#172d59);box-shadow:0 0 20px #755cff33;backdrop-filter:blur(15px)}
+@media(max-width:380px){.universe-sky h1{font-size:24px}.constellation{gap:8px}}
+
+/* PREMIUM LIQUID MEMORY TIMELINE */
+.memory-timeline{position:relative;margin:35px auto 20px;padding:25px 15px;border:1px solid #ffffff55;border-radius:28px;background:linear-gradient(145deg,#fff0f855,#e7dfff55,#dff5ff55);box-shadow:0 12px 35px #a66bff25,inset 0 1px 12px #ffffff99;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);overflow:hidden}
+.memory-timeline>h2{color:#9253bd;margin-bottom:8px}
+.memory-timeline>p{font-size:12px;color:#9675a8;margin-bottom:25px}
+.timeline-item{position:relative;margin:18px 0 18px 12px;padding:18px 14px 18px 48px;text-align:left;border:1px solid #ffffffb5;border-radius:20px;background:linear-gradient(130deg,#ffffffb8,#ffffff55);box-shadow:0 8px 22px #9b70c522,inset 0 1px 8px #ffffffaa;backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px)}
+.timeline-item:before{content:"";position:absolute;left:20px;top:0;bottom:0;width:2px;background:linear-gradient(#ff83c5,#a98bff,#74c9ed);opacity:.8}
+.timeline-item>span{position:absolute;left:4px;top:18px;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border:1px solid #ffffffdd;border-radius:50%;background:linear-gradient(135deg,#ffd5eb,#e3d6ff);box-shadow:0 0 14px #bb8aff77;font-size:16px}
+.timeline-item small{font-size:10px;letter-spacing:2px;color:#a16abf;font-weight:bold}
+.timeline-item h3{margin:7px 0;color:#794d9e;font-size:16px}
+.timeline-item p{font-size:12px;line-height:1.7;color:#806b91;margin:0}
+
+
+/* LIQUID GLASS EVERYWHERE */
+.page .card{border:1px solid #ffffff99;box-shadow:0 12px 35px #8d65b52b,inset 0 1px 12px #ffffff66;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.page button{border:1px solid #ffffff99;box-shadow:0 7px 20px #9860c733,inset 0 1px 6px #ffffff55;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:transform .25s,box-shadow .25s}
+.page button:active{transform:scale(.96);box-shadow:0 3px 12px #9860c744}
+.page input,.page textarea{border:1px solid #ffffffbb;border-radius:14px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.page img{transition:transform .3s,box-shadow .3s}
+.page img:active{transform:scale(.98);box-shadow:0 8px 22px #a66bff44}
+
+
+/* DARK COSMIC INTERACTIVE FEATURES */
+.cosmic-heading{margin:30px 0 15px;color:#a99aff;font-size:13px;letter-spacing:4px;text-shadow:0 0 12px #765cff}
+.cosmic-planet{height:180px;display:flex;align-items:center;justify-content:center;position:relative;margin:20px auto}
+.planet-ring{position:absolute;width:150px;height:65px;border:2px solid #917aff;border-radius:50%;transform:rotate(-22deg);box-shadow:0 0 16px #795cff,inset 0 0 12px #795cff;animation:planetSpin 7s linear infinite}
+.planet-core{font-size:85px;filter:drop-shadow(0 0 22px #765cff);animation:planetFloat 4s ease-in-out infinite}
+@keyframes planetSpin{to{transform:rotate(338deg)}}
+@keyframes planetFloat{50%{transform:translateY(-9px)}}
+.moon-phases{display:flex;justify-content:center;gap:13px;padding:18px 8px;border:1px solid #7162b855;border-radius:20px;background:#111020;box-shadow:inset 0 0 20px #6852bb22}
+.moon-phases span{font-size:23px;filter:drop-shadow(0 0 8px #a48cff);animation:moonGlow 2s ease-in-out infinite alternate}
+.moon-phases span:nth-child(2n){animation-delay:.6s}
+@keyframes moonGlow{to{transform:translateY(-4px);filter:drop-shadow(0 0 14px #a48cff)}}
+.cosmic-wish-input{width:90%;max-width:350px;padding:14px;margin:10px auto;border:1px solid #7162b8!important;border-radius:15px!important;background:#090914!important;color:#fff!important;outline:none}
+.cosmic-wish-input::placeholder{color:#8f88ad}
+.cosmic-wish-message{font-size:12px;color:#aaa0db;margin:12px auto}
+@media(prefers-reduced-motion:reduce){.planet-ring,.planet-core,.moon-phases span{animation:none}}
+
+
+/* COSMIC SHOOTING STARS */
+.universe-sky:before,.universe-sky:after{content:"";position:absolute;pointer-events:none;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:35px 55px 3px #a99aff,90px 120px 2px #fff,150px 35px 3px #8d7aff,220px 160px 2px #fff,300px 65px 3px #8d7aff,380px 125px 2px #fff,450px 45px 3px #a99aff;animation:cosmicTwinkle 3s ease-in-out infinite alternate}
+.universe-sky:after{left:35%;top:15%;animation-delay:1.5s;transform:scale(.7)}
+@keyframes cosmicTwinkle{to{opacity:.25;filter:drop-shadow(0 0 8px #9c82ff)}}
+@media(prefers-reduced-motion:reduce){.universe-sky:before,.universe-sky:after{animation:none}}
+
+
+#shootingStarLayer{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.shooting-star{position:absolute;top:20%;left:-100px;width:110px;height:2px;background:linear-gradient(90deg,transparent,#fff,#a995ff);filter:drop-shadow(0 0 7px #a995ff);transform:rotate(-25deg);animation:shootAcross 1.2s ease-out forwards}
+@keyframes shootAcross{to{left:120%;top:75%;opacity:0}}
+
+
+/* FULL DARK MOVING GALAXY */
+#universe{padding:0!important;min-height:100vh!important;background:#020207!important}
+#universe .universe-sky{width:100%;max-width:none;min-height:100vh;border:0;border-radius:0;box-shadow:none;background:radial-gradient(ellipse at 50% 40%,#100d27 0%,#050510 48%,#000 100%);position:relative}
+#cosmicStarfield{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.universe-sky>*:not(#cosmicStarfield){position:relative;z-index:1}
+.cosmic-dot{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;box-shadow:0 0 7px 2px #a995ff;animation:starDrift linear infinite alternate}
+@keyframes starDrift{0%{transform:translate(0,0);opacity:.15}50%{opacity:1}100%{transform:translate(65px,100px);opacity:.4}}
+#shootingStarLayer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:5}
+.shooting-star{display:block;position:absolute;top:20%;left:-120px;width:120px;height:2px;background:linear-gradient(90deg,transparent,#fff,#a995ff);filter:drop-shadow(0 0 8px #a995ff);transform:rotate(-25deg);animation:shootAcross 1.2s ease-out forwards}
+@keyframes shootAcross{to{left:120%;top:75%;opacity:0}}
+
+
+/* COSMIC VISIBILITY FIX */
+#universe.page.active{
+ display:block!important;position:fixed!important;inset:0!important;
+ z-index:9999!important;padding:0!important;min-height:100vh!important;
+ background:#000!important;overflow-y:auto!important;
+}
+#universe .universe-sky{
+ width:100%!important;max-width:none!important;min-height:100vh!important;
+ border:0!important;border-radius:0!important;position:relative!important;
+ isolation:isolate;background:radial-gradient(ellipse at center,#171039,#03030a 65%,#000)!important;
+}
+#cosmicStarfield{position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important}
+#universe .universe-sky>*:not(#cosmicStarfield):not(#shootingStarLayer){position:relative;z-index:2}
+#shootingStarLayer{position:absolute!important;inset:0!important;z-index:50!important;pointer-events:none!important;overflow:hidden!important}
+#shootingStarLayer .shooting-star{
+ position:absolute;display:block;width:150px;height:3px;left:-170px;top:25%;
+ background:linear-gradient(90deg,transparent,#fff,#b9a4ff);
+ box-shadow:0 0 12px #b9a4ff;transform:rotate(-25deg);
+ animation:shootAcross 1.5s linear forwards;
+}
+
 </style>
 </head>
 
@@ -408,6 +437,7 @@ header{
   <p>A Special শুধু তোমার জন্যই তৈরি হয়েছে আমাদের এই ছোট্ট পৃথিবী।</p>
   <p>আমাদের গোপন পাসওয়ার্ড দাও 🔐</p>
   <input id="password" type="password" placeholder="গোপন পাসওয়ার্ড">
+<button type="button" onclick="togglePasswordVisibility('password',this)">👁 Show Password</button>
   <br>
   <button onclick="login()">আমাদের পৃথিবীতে প্রবেশ করো ❤️</button>
   <p id="error"></p>
@@ -420,7 +450,7 @@ header{
   <div class="home-sparkle">✦ আমাদের ছোট্ট পৃথিবীতে স্বাগতম ✦</div>
   <h1>প্রিয় অরফা, তোমাকে স্বাগতম 🌸</h1>
   <div class="home-photo-frame">
-   <img src="orfa.jpg" alt="Orfa">
+   <img src="orfa5.jpg" alt="Orfa">
   </div>
   <p class="love-caption">অরফা, তোমাকে অনেক ভালোবাসি ❤️🥺</p>
   <div class="home-divider">💗 ✨ 💗 ✨ 💗</div>
@@ -428,13 +458,24 @@ header{
   <p>তোমার হাসি অনেক সুন্দর, তোমার কণ্ঠও ভীষণ মিষ্টি।</p>
   <p>তুমি সত্যিই অনেক অসাধারণ! ✨</p>
   <div class="home-welcome">তোমার সঙ্গে কাটানো প্রতিটি মুহূর্তই আমার কাছে সুন্দর স্মৃতি। 🌷</div>
-  <div class="mini-player">
-   <h2>🎵 আমাদের প্রিয় গান</h2>
-   <button onclick="toggleHomeSong('ourSong')" id="ourSongButton">▶ প্রথম গান চালাও</button>
-   <button onclick="toggleHomeSong('letterSong')" id="letterSongButton">▶ দ্বিতীয় গান চালাও</button>
+  <div class="mini-player premium-player">
+   <div class="album-art">🎧<span>♫</span></div>
+   <p class="player-kicker">OUR LITTLE PLAYLIST</p>
+   <h2 id="trackTitle">আমাদের প্রথম গান 💗</h2>
+   <p id="trackSubtitle">শাওন & অরফা • Special Collection</p>
+   <div class="music-visualizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <div class="player-controls">
+    <button onclick="changeTrack(-1)" aria-label="Previous">⏮</button>
+    <button class="main-play" onclick="toggleHomeSong(currentTrack)" id="mainPlayButton">▶</button>
+    <button onclick="changeTrack(1)" aria-label="Next">⏭</button>
+   </div>
+   <div class="track-picker">
+    <button onclick="selectTrack(0)" id="ourSongButton">♡ প্রথম গান</button>
+    <button onclick="selectTrack(1)" id="letterSongButton">♡ দ্বিতীয় গান</button>
+   </div>
    <p id="musicStatus">পছন্দের গানটি বেছে নাও 💗</p>
   </div>
-  <button class="heart-explosion-button" onclick="heartExplosion()">💖 ভালোবাসার বৃষ্টি</button>
+  <button class="heart-explosion-button" onclick="heartExplosion()"><span class="liquid-icon">💖</span> ভালোবাসার বৃষ্টি</button>
   <h2 class="home-menu-title">Explore Our Little World 💕</h2>
   <div class="nav">
    <button onclick="showPage('letter')">💌 ভালোবাসার চিঠি</button>
@@ -449,15 +490,43 @@ header{
  </div>
 </section>
 
+
+<!-- OUR UNIVERSE -->
+<section id="universe" class="page">
+ <div class="universe-sky">
+  <div id="cosmicStarfield" aria-hidden="true"></div>
+  <div class="universe-moon">🌙</div>
+  <p class="universe-label">OUR LITTLE UNIVERSE</p>
+  <h1>এক আকাশের দুই তারা ✨</h1>
+  <div class="constellation">
+   <span>✦</span><i></i><span>✧</span><i></i><span>✦</span>
+  </div>
+  <h2>SHAWON <span>♡</span> ORFA</h2>
+  <p>দূরত্ব যতই হোক, একই আকাশের নিচে আমাদের গল্প।</p>
+  <div class="universe-stars">✧　⋆　✦　⋆　✧　⋆　✦</div>
+  <div class="cosmic-planet"><div class="planet-ring"></div><div class="planet-core">🪐</div></div>
+  <h3 class="cosmic-heading">MOON PHASES</h3>
+  <div class="moon-phases"><span>🌑</span><span>🌒</span><span>🌓</span><span>🌔</span><span>🌕</span></div>
+  <h3 class="cosmic-heading">MAKE A WISH ✨</h3>
+  <input id="cosmicWish" class="cosmic-wish-input" placeholder="Write a beautiful wish..." maxlength="100">
+  <button type="button" onclick="saveCosmicWish()">🌠 Save My Wish</button>
+  <button type="button" onclick="launchShootingStar()">☄️ Launch Shooting Star</button>
+  <div id="shootingStarLayer" aria-hidden="true"></div>
+  <p id="cosmicWishMessage" class="cosmic-wish-message">তোমার সুন্দর ইচ্ছেটি লিখে রাখো ✨</p>
+  <p class="universe-note">তোমার প্রতিটি স্বপ্ন আলোকিত হোক তারার মতো। 💜</p>
+  <button onclick="showPage('home')">🏠 ফিরে যাও</button>
+ </div>
+</section>
+
 <!-- LETTER -->
 <section id="letter" class="page">
  <div class="card">
-  <h1>💌 A Letter For You</h1>
-  <p>প্রিয় অরফা,</p>
-  <p>তুমি আমার জীবনের গল্পের খুব সুন্দর একটি অংশ। তোমার সঙ্গে কাটানো প্রতিটি স্মৃতি আমার কাছে বিশেষ।</p>
-  <p>দূরত্ব আমাদের আলাদা রাখতে পারে, কিন্তু যত্ন, সম্মান আর বোঝাপড়া আমাদের কাছাকাছি রাখবে।</p>
-  <p>আমার জীবনের সুন্দর একজন মানুষ হওয়ার জন্য তোমাকে ধন্যবাদ।</p>
-  <h2>সবসময় হাসিখুশি থেকো 🌸</h2>
+  <h1>💌 তোমার জন্য একটি চিঠি</h1>
+  <p>প্রিয় অরফা, ❤️</p>
+  <p>তোমাকে আমি অনেক বেশি ভালোবাসি। হয়তো কথায় কখনো আমার ভালোবাসা পুরোপুরি বোঝাতে পারি না, কিন্তু তুমি আমার কাছে অনেক বেশি গুরুত্বপূর্ণ।</p>
+  <p>অরফু, কখনো আমাকে ছেড়ে যেও না। কোনো ভুল বোঝাবুঝি হলে আমরা কথা বলে সব ঠিক করে নেব। একে অপরকে বুঝব, সম্মান করব এবং বিশ্বাস রাখব।</p>
+  <p>দূরত্ব যতই থাকুক, তোমার প্রতি আমার যত্ন আর ভালোবাসা যেন সবসময় অটুট থাকে। তোমার হাসি দেখতে চাই সবসময়। 🌸</p>
+  <h2>তোমাকে অনেক বেশি ভালোবাসি, অরফু। ❤️</h2>
   <p>ইতি, তোমার শাওন ❤️</p>
   <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>\n  </div>
  </div>
@@ -481,6 +550,7 @@ header{
    <h1>🔐 স্মৃতির ঘর</h1>
    <p>আমাদের স্মৃতিগুলো দেখতে গোপন পাসওয়ার্ড দাও 💗</p>
    <input id="memoriesPassword" type="password" placeholder="Memories Password">
+<button type="button" onclick="togglePasswordVisibility('memoriesPassword',this)">👁 Show Password</button>
    <button onclick="unlockMemories()">🔓 প্রবেশ করো</button>
    <p id="memoriesError"></p>
   </div>
@@ -498,6 +568,14 @@ header{
     <img src="memory8.jpg" alt="Memory 8">
     <img src="shawon-new.webp" alt="Shawon">
    </div>
+   <div class="memory-timeline">
+    <h2>💜 Our Story Timeline</h2>
+    <p>একসঙ্গে পথচলার কিছু বিশেষ মুহূর্ত</p>
+    <div class="timeline-item"><span>💗</span><small>08 MARCH 2026</small><h3>Relationship Started</h3><p>শুরু হলো Shawon ও Orfa-র একসঙ্গে পথচলার গল্প।</p></div>
+    <div class="timeline-item"><span>💌</span><small>23 APRIL</small><h3>Our First Conversation</h3><p>প্রথম কথার সেই সুন্দর স্মৃতি, যা গল্পের অংশ হয়ে রইল।</p></div>
+    <div class="timeline-item"><span>🌸</span><small>OUR JOURNEY</small><h3>Beautiful Memories</h3><p>হাসি, গল্প, যত্ন আর ছোট ছোট সুন্দর মুহূর্ত।</p></div>
+    <div class="timeline-item"><span>✨</span><small>TODAY & BEYOND</small><h3>Our Story Continues</h3><p>সম্মান, বিশ্বাস ও বোঝাপড়ায় সামনে এগিয়ে চলা।</p></div>
+   </div>
   </div>
   <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>
  </div>
@@ -510,6 +588,7 @@ header{
    <h1>🔐 বিশেষ উপহারের ঘর</h1>
    <p>তোমার জন্য রাখা উপহারটি দেখতে গোপন পাসওয়ার্ড দাও 🎁</p>
    <input id="giftPassword" type="password" placeholder="Gift Password">
+<button type="button" onclick="togglePasswordVisibility('giftPassword',this)">👁 Show Password</button>
    <button onclick="unlockGift()">🎀 উপহার খুলে দেখো</button>
    <p id="giftError"></p>
   </div>
@@ -561,7 +640,9 @@ header{
 <!-- CELEBRATION -->
 <section id="celebration" class="page">
  <div class="card celebration-card">
-  <div id="celebrationLock"><h1>🔐 গোপন আনন্দের ঘর</h1><p>পাসওয়ার্ড দাও 🖤</p><input id="celebrationPassword" type="password" placeholder="Password"><button onclick="unlockCelebration()">🔓 প্রবেশ করো</button><p id="celebrationError"></p></div><div id="celebrationContent" style="display:none">  <div class="love-cartoon-scene"><span class="love-bear left">🐻</span><span class="made-heart">💗</span><span class="love-bear right">🐰</span></div><h2 class="love-message">I Love You so Much Dear Orfuuu ❤️</h2>
+  <div id="celebrationLock"><h1>🔐 গোপন আনন্দের ঘর</h1><p>পাসওয়ার্ড দাও 🖤</p><input id="celebrationPassword" type="password" placeholder="Password">
+<button type="button" onclick="togglePasswordVisibility('celebrationPassword',this)">👁 Show Password</button><button onclick="unlockCelebration()">🔓 প্রবেশ করো</button><p id="celebrationError"></p></div><div id="celebrationContent" style="display:none">  <div class="love-cartoon-scene"><span class="love-bear left">🐻</span><span class="made-heart">💗</span><span class="love-bear right">🐰</span></div>
+  <div class="home-photo-frame"><img src="orfa5.jpg" alt="Orfa"></div><h2 class="love-message">I Love You so Much Dear Orfuuu ❤️</h2>
   <div class="home-sparkle">✦ একটি সুন্দর মুহূর্ত ✦</div>
   <h1>🎉 আমাদের আনন্দের উৎসব!</h1>
   <h2>Shawon <span>❤️</span> Orfa</h2>
@@ -573,40 +654,16 @@ header{
  </div>
 </section>
 
-<!-- COLOURFUL BALLOON SURPRISE -->
-<section id="balloonPage" class="page">
- <div class="surprise-card">
-  <h1>🎈 তোমার জন্য ছোট্ট সারপ্রাইজ 🎀</h1>
-  <p>অরফা, বেলুনগুলোতে টাচ করো! 💗</p>
-  <div class="balloons">
-   <button class="balloon" onclick="popBalloon(0)">🎈</button>
-   <button class="balloon" onclick="popBalloon(1)">🎈</button>
-   <button class="balloon" onclick="popBalloon(2)">🎈</button>
-  </div>
-  <p id="balloonMessage">তোমার জন্য তিনটি ছোট্ট সারপ্রাইজ অপেক্ষা করছে! ✨</p>
-  <button id="balloonNext" onclick="showPage('envelopePage')">বিশেষ চিঠিটি খোলো 💌</button>
- </div>
-</section>
 
-<!-- MIDNIGHT ENVELOPE SURPRISE -->
-<section id="envelopePage" class="page">
- <div class="envelope-card">
-  <h1>💌 তোমার জন্য একটি গোপন চিঠি</h1>
-  <p>যত্ন আর ভালোবাসায় মোড়ানো ছোট্ট একটি বার্তা ✨</p>
-  <div class="envelope" onclick="openEnvelope()">💗</div>
-  <p>চিঠি খুলতে খামটিতে টাচ করো 🌸</p>
-  <div id="specialLetter" class="letter-content">
-   <h2>প্রিয় অরফা, 💖</h2>
-   <p>তুমি আমার জীবনের খুব সুন্দর একটি অংশ। তোমার সঙ্গে কথা বলা, হাসি ভাগ করে নেওয়া আর ছোট ছোট মুহূর্তগুলো আমার কাছে অনেক মূল্যবান। ❤️</p>
-   <p>দূরে থাকলেও তোমার জন্য আমার শুভকামনা আর যত্ন সবসময় থাকবে। তোমার স্বপ্নগুলো পূরণ হোক, প্রতিটি দিন সুন্দর কাটুক। 🌸</p>
-   <p>আমাদের প্রতিটি স্মৃতি হোক আরও মধুর, আর আমাদের মাঝে থাকুক সম্মান, বিশ্বাস ও বোঝাপড়া। 💗</p>
-   <h2>সবসময় হাসিখুশি থেকো! 🌷</h2>
-   <p>অনেক যত্নসহ,</p>
-   <h2>তোমার শাওন ❤️</h2>
-   <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>
-  </div>
- </div>
-</section>
+<nav class="liquid-dock" id="liquidDock">
+ <button onclick="showPage('home')" data-page="home"><span>⌂</span><small>Home</small></button>
+ <button onclick="showPage('universe')" data-page="universe"><span>🌌</span><small>Universe</small></button>
+ <button onclick="showPage('letter')" data-page="letter"><span>💌</span><small>Letter</small></button>
+ <button onclick="showPage('memories')" data-page="memories"><span>📸</span><small>Memories</small></button>
+ <button onclick="showPage('gift')" data-page="gift"><span>🎁</span><small>Gift</small></button>
+ <button onclick="showPage('celebration')" data-page="celebration"><span>🎉</span><small>Celebration</small></button>
+</nav>
+
 
 <footer>শাওনের পক্ষ থেকে অনেক যত্নে তৈরি ❤️</footer>
 
@@ -637,7 +694,7 @@ function showPage(id){
 
 function login(){
  if(document.getElementById('password').value==='shanu+orfuu'){
-  showPage('balloonPage');
+  showPage('home');
   document.getElementById('error').innerText='';
   const song=document.getElementById('ourSong');
   song.volume=0;
@@ -666,85 +723,41 @@ for(let i=0;i<18;i++){
  h.style.fontSize=(15+Math.random()*15)+'px';
  document.body.appendChild(h);
 }
-let poppedBalloons = 0;
-const balloonMessages = [
- "তোমার হাসি আমার ছোট্ট পৃথিবীকে সুন্দর করে! 🌸",
- "তোমার খুশি আমার কাছে অনেক গুরুত্বপূর্ণ! 💗",
- "তোমার জন্য একগুচ্ছ হাসি আর শুভকামনা! 🥰"
-];
-
-function popBalloon(index){
- const balloons=document.querySelectorAll('#balloonPage .balloon');
- const balloon=balloons[index];
-
- if(!balloon || balloon.classList.contains('popped')) return;
-
- balloon.classList.add('popped');
-
- const popup = document.createElement('div');
- popup.className = 'balloon-pop-message';
- popup.innerText = balloonMessages[index];
- const rect = balloon.getBoundingClientRect();
- popup.style.left = Math.max(10, Math.min(rect.left + rect.width/2 - 125, window.innerWidth - 260)) + 'px';
- popup.style.top = Math.max(10, rect.top - 65) + 'px';
- document.getElementById('balloonPage').appendChild(popup);
- setTimeout(() => popup.remove(), 3000);
-
- document.getElementById('balloonMessage').innerText = 'আরও একটি সারপ্রাইজ বাকি! ✨';
- poppedBalloons++;
-
- if(poppedBalloons===3){
-  document.getElementById('balloonMessage').innerText =
-   'তিনটি সারপ্রাইজই তোমার! এবার চিঠিটা খোলো! 💖';
-  document.getElementById('balloonNext').style.display='inline-block';
- }
+let currentTrack="ourSong";
+function selectTrack(index){
+ const wasPlaying=!document.getElementById(currentTrack).paused;
+ document.getElementById("ourSong").pause();
+ document.getElementById("letterSong").pause();
+ currentTrack=index===0?"ourSong":"letterSong";
+ document.getElementById("trackTitle").innerText=index===0?"আমাদের প্রথম গান 💗":"আমাদের দ্বিতীয় গান 🌸";
+ document.getElementById("ourSongButton").innerText=index===0?"♥ প্রথম গান":"♡ প্রথম গান";
+ document.getElementById("letterSongButton").innerText=index===1?"♥ দ্বিতীয় গান":"♡ দ্বিতীয় গান";
+ document.getElementById("mainPlayButton").innerText="▶";
+ document.getElementById("musicStatus").innerText="নতুন গান বেছে নেওয়া হয়েছে 🎵";
+ if(wasPlaying) toggleHomeSong(currentTrack);
 }
-
-function openEnvelope(){
- document.getElementById('specialLetter').style.display='block';
- document.querySelector('#envelopePage .envelope').style.display='none';
-
- const firstSong = document.getElementById('ourSong');
- const secondSong = document.getElementById('letterSong');
-
- firstSong.pause();
- secondSong.volume = 1;
- secondSong.currentTime = 0;
-
- secondSong.play().catch(function(error){
-  document.getElementById('specialLetter').insertAdjacentHTML(
-   'afterbegin',
-   '<p>দ্বিতীয় গান চালু করতে আবার একবার খামে টাচ করো 🎵</p>'
-  );
- });
+function changeTrack(direction){
+ selectTrack(currentTrack==="ourSong"?1:0);
 }
-
-
-function toggleHomeSong(id){
- const first=document.getElementById('ourSong');
- const second=document.getElementById('letterSong');
+function toggleHomeSong(id=currentTrack){
+ const first=document.getElementById("ourSong");
+ const second=document.getElementById("letterSong");
  const chosen=document.getElementById(id);
- const other=id==='ourSong'?second:first;
- const button=document.getElementById(id==='ourSong'?'ourSongButton':'letterSongButton');
- const otherButton=document.getElementById(id==='ourSong'?'letterSongButton':'ourSongButton');
- const status=document.getElementById('musicStatus');
- const label=id==='ourSong'?'প্রথম':'দ্বিতীয়';
- const otherLabel=id==='ourSong'?'দ্বিতীয়':'প্রথম';
-
+ const other=id==="ourSong"?second:first;
+ const button=document.getElementById("mainPlayButton");
+ const status=document.getElementById("musicStatus");
  if(!chosen.paused){
   chosen.pause();
-  button.innerText='▶ '+label+' গান চালাও';
-  status.innerText='গান থামানো হয়েছে 💗';
+  button.innerText="▶";
+  status.innerText="গান থামানো হয়েছে 💗";
   return;
  }
  other.pause();
- otherButton.innerText='▶ '+otherLabel+' গান চালাও';
  chosen.play().then(()=>{
-  button.innerText='⏸ '+label+' গান থামাও';
-  status.innerText='এখন '+label+' গান বাজছে 🎶';
- }).catch(()=>{
-  status.innerText='গান চালু করতে আবার বাটনে চাপ দাও 🎵';
- });
+  currentTrack=id;
+  button.innerText="Ⅱ";
+  status.innerText=id==="ourSong"?"এখন প্রথম গান বাজছে 🎶":"এখন দ্বিতীয় গান বাজছে 🎶";
+ }).catch(()=>{status.innerText="গান চালু করতে আবার বাটনে চাপ দাও 🎵";});
 }
 function startCelebration(){
  const messages=[
@@ -831,9 +844,71 @@ function showNoAnswer(){
  b.style.left=(Math.random()*160-80)+'px';
  b.style.top=(Math.random()*100-50)+'px';
 }
+
+function saveCosmicWish(){
+ const input=document.getElementById("cosmicWish");
+ const message=document.getElementById("cosmicWishMessage");
+ if(!input||!message)return;
+ const wish=input.value.trim();
+ if(!wish){message.innerText="আগে তোমার ইচ্ছেটি লিখো ✨";return;}
+ try{localStorage.setItem("shawonCosmicWish",wish);message.innerText="তোমার ইচ্ছেটি এই ডিভাইসে সেভ হয়েছে ✨";}
+ catch(e){message.innerText="সেভ করা যায়নি, আবার চেষ্টা করো।";}
+}
+
+
+function createCosmicStars(){
+ const field=document.getElementById("cosmicStarfield");
+ if(!field)return;
+ field.innerHTML="";
+ for(let i=0;i<100;i++){
+  const star=document.createElement("span");
+  star.className="cosmic-dot";
+  star.style.left=Math.random()*100+"%";
+  star.style.top=Math.random()*100+"%";
+  star.style.animationDuration=(2+Math.random()*5)+"s";
+  star.style.animationDelay=(-Math.random()*5)+"s";
+  star.style.opacity=Math.random();
+  field.appendChild(star);
+ }
+}
+function launchShootingStar(){
+ const sky=document.querySelector(".universe-sky");
+ const layer=document.getElementById("shootingStarLayer");
+ if(!sky||!layer)return;
+ const star=document.createElement("span");
+ star.className="shooting-star";
+ layer.appendChild(star);
+ star.addEventListener("animationend",()=>star.remove(),{once:true});
+}
+
+function togglePasswordVisibility(id,button){
+ const field=document.getElementById(id);
+ if(!field)return;
+ const show=field.type==="password";
+ field.type=show?"text":"password";
+ button.innerText=show?"🙈 Hide Password":"👁 Show Password";
+}
 </script>
-</body>
-</html>
+
+<style>
+#home .nav,#home .home-menu-title{display:none!important}
+</style>
+<script>
+(function(){
+ const originalShowPage=window.showPage;
+ window.showPage=function(id){
+  originalShowPage(id);
+  if(id==="universe"){createCosmicStars();document.getElementById("universe").style.display="block";}
+  const hidden=["login"].includes(id);
+  document.getElementById("liquidDock").style.display=hidden?"none":"flex";
+  document.querySelectorAll(".liquid-dock [data-page]").forEach(function(b){
+   b.classList.remove("active"); if(b.dataset.page===id){ void b.offsetWidth; b.classList.add("active"); }
+  });
+ };
+ document.getElementById("liquidDock").style.display="none";
+})();
+</script>
+
 
 <style>
 .celebration-card{
@@ -1156,3 +1231,201 @@ function unlockCelebration(){
  to{text-shadow:0 0 18px #ff36c8,0 0 35px #a020f0}
 }
 </style>
+
+<style>
+#home .nav{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:13px;
+ margin:24px auto;
+}
+#home .nav button{
+ min-height:100px;
+ margin:0;
+ padding:15px 8px;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ gap:9px;
+ border:1px solid #ffffffcc;
+ border-radius:20px;
+ background:linear-gradient(145deg,#ffffffdd,#f5e3ffcc);
+ color:#713c83;
+ font-size:14px;
+ font-weight:700;
+ box-shadow:0 8px 22px #9c55bd33,inset 0 1px 8px #ffffff;
+ transition:transform .25s,box-shadow .25s;
+}
+#home .nav button::first-letter{
+ font-size:25px;
+}
+#home .nav button:active{
+ transform:scale(.94);
+ box-shadow:0 3px 12px #a34dff66;
+}
+#home .home-menu-title{
+ margin-top:28px;
+ letter-spacing:1px;
+ color:#8b3d9c;
+ text-shadow:0 2px 10px #ffffff;
+}
+@media(max-width:350px){
+ #home .nav{grid-template-columns:1fr}
+}
+</style>
+
+<style>
+/* PREMIUM LIQUID GLASS NAVIGATION */
+#home .nav{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:15px;
+ margin:28px auto;
+ perspective:900px;
+}
+#home .nav button{
+ position:relative;
+ overflow:hidden;
+ isolation:isolate;
+ min-height:112px;
+ margin:0;
+ padding:18px 10px;
+ border:1px solid #ffffffcc;
+ border-radius:24px;
+ color:#fff;
+ font-family:Arial,sans-serif;
+ font-size:15px;
+ font-weight:700;
+ letter-spacing:.3px;
+ background:
+  linear-gradient(135deg,#ffffff55,#ffffff08),
+  linear-gradient(135deg,#ff55a5,#9b5cff,#397dff);
+ background-size:100% 100%,200% 200%;
+ box-shadow:
+  0 12px 25px #874acb40,
+  inset 0 1px 5px #ffffffaa,
+  inset 0 -8px 18px #421c8730;
+ backdrop-filter:blur(16px);
+ -webkit-backdrop-filter:blur(16px);
+ transition:transform .35s ease,box-shadow .35s ease,background-position .5s;
+ animation:liquidFloat 4s ease-in-out infinite;
+}
+#home .nav button:nth-child(2){background-image:linear-gradient(135deg,#ffffff55,#ffffff08),linear-gradient(135deg,#ff8b54,#ed4eaa,#9d55ff)}
+#home .nav button:nth-child(3){background-image:linear-gradient(135deg,#ffffff55,#ffffff08),linear-gradient(135deg,#21c8c5,#397dff,#865cff)}
+#home .nav button:nth-child(4){background-image:linear-gradient(135deg,#ffffff55,#ffffff08),linear-gradient(135deg,#ff70b7,#ff547e,#a94cff)}
+#home .nav button:nth-child(5){background-image:linear-gradient(135deg,#ffffff55,#ffffff08),linear-gradient(135deg,#27c99b,#168fba,#5969e9)}
+#home .nav button:nth-child(6){background-image:linear-gradient(135deg,#ffffff55,#ffffff08),linear-gradient(135deg,#a45cff,#e34eaa,#ff8b64)}
+#home .nav button:nth-child(7){background-image:linear-gradient(135deg,#ffffff55,#ffffff08),linear-gradient(135deg,#ffad42,#ff648f,#9e56dc)}
+#home .nav button::before{
+ content:"";
+ position:absolute;
+ z-index:-1;
+ width:150%;
+ height:150%;
+ top:-120%;
+ left:-100%;
+ background:linear-gradient(115deg,transparent 35%,#ffffff88 48%,transparent 60%);
+ transform:rotate(15deg);
+ transition:all .65s ease;
+}
+#home .nav button:active{
+ transform:scale(.94) rotateX(5deg);
+ box-shadow:0 5px 12px #623b9a66,inset 0 2px 12px #ffffff88;
+}
+#home .nav button:active::before{
+ top:100%;
+ left:100%;
+}
+@keyframes liquidFloat{
+ 0%,100%{transform:translateY(0)}
+ 50%{transform:translateY(-3px)}
+}
+#home .nav button:nth-child(even){animation-delay:-2s}
+#home .home-menu-title{
+ color:#7736a5;
+ text-shadow:0 3px 15px #ffffff;
+ letter-spacing:1.5px;
+}
+@media(max-width:350px){
+ #home .nav{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ #home .nav button{animation:none;transition:none}
+}
+</style>
+
+<style>
+.liquid-dock{
+ position:fixed;z-index:9999;bottom:22px;left:50%;
+ transform:translateX(-50%);
+ width:min(92%,390px);height:76px;
+ display:flex;align-items:center;justify-content:space-around;
+ padding:8px;border:1px solid #ffffff70;border-radius:35px;
+ background:linear-gradient(135deg,#ffffff35,#ffffff0b);
+ backdrop-filter:blur(24px) saturate(180%);
+ -webkit-backdrop-filter:blur(24px) saturate(180%);
+ box-shadow:0 12px 35px #7136a955,inset 0 1px 10px #ffffff55;
+}
+.liquid-dock button{
+ position:relative;z-index:1;flex:1;height:58px;
+ display:flex;flex-direction:column;align-items:center;
+ justify-content:center;gap:3px;border:0;background:transparent;
+ color:#fff;border-radius:25px;font-size:12px;
+ transition:transform .35s,color .35s;
+}
+.liquid-dock button span{font-size:23px;transition:.35s}
+.liquid-dock button small{font-size:10px;font-weight:bold}
+.liquid-dock button.active{
+ color:#fff;transform:translateY(-7px);
+}
+.liquid-dock button.active span{
+ transform:scale(1.25);
+ filter:drop-shadow(0 0 9px #ff7bdc);
+}
+.liquid-dock button.active:before{
+ content:"";position:absolute;inset:0;
+ z-index:-1;border-radius:45% 55% 52% 48%;
+ background:linear-gradient(135deg,#ff55b7cc,#8c5cffcc,#38caffcc);
+ filter:blur(1px);
+ animation:liquidMorph 3s ease-in-out infinite;
+ box-shadow:0 0 22px #d65bff99;
+}
+@keyframes liquidMorph{
+ 0%,100%{border-radius:45% 55% 52% 48%}
+ 50%{border-radius:60% 40% 38% 62%}
+}
+.liquid-more-panel{
+ position:fixed;z-index:9998;bottom:108px;left:50%;
+ transform:translate(-50%,15px) scale(.9);
+ opacity:0;pointer-events:none;
+ display:grid;grid-template-columns:repeat(2,1fr);gap:10px;
+ width:min(85%,310px);padding:16px;border-radius:25px;
+ background:#241432dd;border:1px solid #ffffff55;
+ backdrop-filter:blur(22px);
+ box-shadow:0 10px 35px #0005;
+ transition:.3s;
+}
+.liquid-more-panel.open{
+ opacity:1;pointer-events:auto;
+ transform:translate(-50%,0) scale(1);
+}
+.liquid-more-panel button{
+ border:1px solid #ffffff55;border-radius:18px;padding:13px 6px;
+ color:white;background:linear-gradient(120deg,#e64eaa,#7653db,#358edb);
+ font-weight:bold;
+}
+@media(max-width:380px){
+ .liquid-dock{height:68px;bottom:14px}
+ .liquid-dock button span{font-size:20px}
+}
+body{padding-bottom:110px}
+.liquid-dock{width:96%;max-width:520px;gap:2px;padding:6px}
+.liquid-dock button{flex:1;min-width:0;padding:2px}
+.liquid-dock button span{font-size:19px}
+.liquid-dock button small{font-size:8px;white-space:nowrap}
+@media(max-width:380px){.liquid-dock{width:98%;gap:0;padding:4px}.liquid-dock button small{font-size:7px}.liquid-dock button span{font-size:17px}}
+</style>
+
+</body>
+</html>
