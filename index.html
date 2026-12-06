@@ -157,7 +157,240 @@ header{
 @keyframes captionGlow{
   from{box-shadow:0 0 8px #ff75bd}
   to{box-shadow:0 0 22px #bd78ff}
-}</style>
+}/* BALLOON SURPRISE PAGE */
+#balloonPage{
+ background:linear-gradient(135deg,#ffb6dc,#d9b5ff,#a9eaff,#fff0a8);
+ min-height:100vh;text-align:center;padding:30px 15px;
+}
+#balloonPage .surprise-card{
+ max-width:600px;margin:20px auto;padding:25px 15px;
+ border-radius:30px;background:#ffffffcc;
+ border:3px solid white;box-shadow:0 0 30px #ff70bd;
+}
+#balloonPage h1{color:#ed3999;text-shadow:0 0 15px #ff9bd2}
+#balloonPage .balloons{
+ display:flex;justify-content:center;gap:18px;
+ flex-wrap:wrap;margin:35px auto;
+}
+#balloonPage .balloon{
+ width:90px;height:115px;border:0;border-radius:50% 50% 45% 45%;
+ font-size:45px;margin:8px;
+ animation:balloonFloat 2s ease-in-out infinite alternate;
+}
+#balloonPage .balloon:nth-child(1){background:linear-gradient(#ff69b4,#ffb6dc)}
+#balloonPage .balloon:nth-child(2){background:linear-gradient(#a66bff,#d9b5ff)}
+#balloonPage .balloon:nth-child(3){background:linear-gradient(#42cfff,#a9eaff)}
+@keyframes balloonFloat{
+ from{transform:translateY(0) rotate(-4deg)}
+ to{transform:translateY(-15px) rotate(4deg)}
+}
+#balloonPage .balloon.popped{
+ animation:popBalloon .35s forwards;pointer-events:none;
+}
+@keyframes popBalloon{
+ to{transform:scale(1.7);opacity:0}
+}
+#balloonMessage{
+ min-height:65px;color:#d52c89;font-weight:bold;font-size:19px;
+ padding:12px;
+}
+#balloonNext{display:none}
+
+/* MIDNIGHT ENVELOPE PAGE */
+#envelopePage{
+ min-height:100vh;text-align:center;padding:30px 15px;
+ background:radial-gradient(circle at top,#493078,#17132f 55%,#080817);
+ color:#fff0d2;
+}
+#envelopePage .envelope-card{
+ max-width:600px;margin:25px auto;padding:28px 18px;
+ border:2px solid #f5d58b;border-radius:28px;
+ background:linear-gradient(145deg,#28204b,#15142f);
+ box-shadow:0 0 25px #b58aff88,0 0 45px #e8c46a44;
+}
+#envelopePage h1{color:#ffe1a0;text-shadow:0 0 15px #d8a84f}
+#envelopePage p{color:#f7e9ff}
+#envelopePage .envelope{
+ width:220px;height:145px;margin:35px auto;
+ position:relative;cursor:pointer;
+ background:linear-gradient(145deg,#ffb7d9,#e875ae);
+ border:3px solid #ffe3ad;border-radius:12px;
+ box-shadow:0 0 25px #ffb6dc88;
+ display:flex;align-items:center;justify-content:center;
+ font-size:55px;
+}
+#envelopePage .envelope:before{
+ content:"";position:absolute;top:0;left:0;width:0;height:0;
+ border-left:107px solid transparent;border-right:107px solid transparent;
+ border-top:80px solid #ffdaeb;
+ filter:drop-shadow(0 3px 3px #a83b75);
+}
+#envelopePage .letter-content{
+ display:none;text-align:left;margin-top:25px;padding:22px;
+ border-radius:20px;border:1px solid #f5d58b;
+ background:linear-gradient(135deg,#fff0d5,#f5d8ff);
+ color:#493078;box-shadow:0 0 22px #d8a84f66;
+}
+#envelopePage .letter-content p{color:#493078}
+#envelopePage .letter-content h2{color:#a34c91}
+#envelopePage button{
+ background:linear-gradient(90deg,#e6b85c,#f18abb,#a77aff);
+ color:#241b3c;
+}
+
+
+/* Bengali balloon pop animation */
+#balloonPage{position:relative;overflow:hidden}
+#balloonPage .balloon-pop-message{
+ position:fixed;z-index:9999;width:250px;max-width:80vw;
+ padding:14px;border-radius:22px;
+ background:linear-gradient(135deg,#fff,#ffe0f2,#e8dcff);
+ color:#b52b83;font-size:17px;font-weight:bold;
+ text-align:center;border:2px solid white;
+ box-shadow:0 0 22px #ff70bd;pointer-events:none;
+ animation:bengaliMessagePop 2.8s ease forwards;
+}
+@keyframes bengaliMessagePop{
+ 0%{opacity:0;transform:scale(.2) translateY(25px)}
+ 15%{opacity:1;transform:scale(1.12)}
+ 25%{transform:scale(1)}
+ 75%{opacity:1;transform:translateY(-25px)}
+ 100%{opacity:0;transform:translateY(-55px) scale(.85)}
+}
+\n
+/* PREMIUM HOME PAGE ONLY */
+#home{
+ position:relative;
+ overflow:hidden;
+ padding:25px 12px 40px;
+}
+#home .home-card{
+ position:relative;
+ overflow:hidden;
+ max-width:680px;
+ padding:28px 18px;
+ border:2px solid #fff;
+ border-radius:30px;
+ background:linear-gradient(145deg,#fff4faee,#f2e6ffee,#e9f8ffee);
+ box-shadow:0 0 22px #ff70bd88,0 0 50px #a78bfa55;
+}
+#home .home-sparkle{
+ display:inline-block;
+ padding:9px 16px;
+ border-radius:30px;
+ color:#fff;
+ background:linear-gradient(90deg,#ff65aa,#a66bff,#53c8ff);
+ font-size:12px;
+ font-weight:bold;
+ letter-spacing:2px;
+ box-shadow:0 0 18px #e879c7aa;
+ animation:homeGlow 2s infinite alternate;
+}
+#home h1{
+ margin-top:20px;
+ font-size:30px;
+ background:linear-gradient(90deg,#ff3699,#a45bdf,#438fe9);
+ -webkit-background-clip:text;
+ background-clip:text;
+ color:transparent;
+}
+#home .home-photo-frame{
+ width: min(290px,85%);
+ margin:18px auto;
+ padding:7px;
+ border-radius:28px;
+ background:linear-gradient(135deg,#ff55a5,#b77aff,#55d5ff,#ffcf75);
+ box-shadow:0 0 18px #ff65b5,0 0 35px #a77aff88;
+ animation:homeGlow 2.5s infinite alternate;
+}
+#home .home-photo-frame img{
+ display:block;
+ width:100%;
+ height:300px;
+ max-width:none;
+ margin:0;
+ border:3px solid white;
+ border-radius:23px;
+ object-fit:cover;
+}
+#home .love-caption{
+ margin-top:18px;
+}
+#home .home-divider{
+ margin:18px 0;
+ color:#e94b9d;
+ letter-spacing:5px;
+ font-size:19px;
+}
+#home .home-welcome{
+ margin:18px auto;
+ padding:14px;
+ max-width:500px;
+ border:1px solid white;
+ border-radius:18px;
+ color:#914dcc;
+ background:linear-gradient(100deg,#ffe0f0,#eee0ff,#dff7ff);
+ box-shadow:0 5px 18px #c77bd755;
+ font-size:15px;
+}
+#home .home-menu-title{
+ margin-top:25px;
+}
+#home .nav{
+ gap:8px;
+ margin-top:18px;
+}
+#home .nav button{
+ flex:1 1 145px;
+ min-height:48px;
+ margin:3px;
+ border:1px solid #ffffffaa;
+ background:linear-gradient(110deg,#ff55a5,#a66bff,#45bfff);
+ box-shadow:0 5px 15px #bd72b766;
+ transition:transform .25s,box-shadow .25s;
+}
+#home .nav button:active{
+ transform:scale(.94);
+}
+#home .home-footer{
+ margin-top:25px;
+ padding-top:16px;
+ border-top:1px solid #e9b5dc;
+ color:#a04eaa;
+ font-size:14px;
+ font-weight:bold;
+}
+#home .home-footer span{
+ display:inline-block;
+ animation:homeHeart 1s infinite alternate;
+}
+@keyframes homeGlow{
+ from{filter:brightness(1);box-shadow:0 0 12px #ff70bd88}
+ to{filter:brightness(1.08);box-shadow:0 0 27px #b77affaa}
+}
+@keyframes homeHeart{
+ to{transform:scale(1.35)}
+}
+@media(max-width:420px){
+ #home .home-card{padding:23px 12px}
+ #home h1{font-size:26px}
+ #home .home-photo-frame img{height:270px}
+ #home .nav button{flex-basis:125px;font-size:13px;padding:11px 8px}
+}
+\n
+#proposal .question-card{position:relative;overflow:hidden}
+#proposal .answer-buttons{min-height:90px;align-items:center}
+#proposal .no-answer{touch-action:manipulation}
+ /* BANGLA FEATURES */
+.mini-player{margin:20px auto;padding:16px;border-radius:20px;background:linear-gradient(120deg,#ffe0f0,#eee0ff,#dff7ff);color:#914dcc}
+.mini-player button,.heart-explosion-button{margin:10px;padding:12px 20px;border:0;border-radius:25px;background:linear-gradient(100deg,#ff55a5,#a66bff,#45bfff);color:white;font-weight:bold}
+.answer-buttons{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:22px}
+.answer-buttons button{min-width:100px}
+.confetti-piece{position:fixed;top:-20px;z-index:9999;pointer-events:none;animation:confettiFall 3.2s linear forwards}
+@keyframes confettiFall{to{transform:translate(var(--drift),105vh) rotate(900deg);opacity:0}}
+.burst-heart{position:fixed;z-index:9998;pointer-events:none;animation:heartBurst 1.8s ease-out forwards}
+@keyframes heartBurst{to{transform:translate(var(--x),var(--y)) scale(.2) rotate(360deg);opacity:0}}
+</style>
 </head>
 
 <body>
@@ -166,37 +399,53 @@ header{
 </header>
 
 <audio id="ourSong" src="song.mp3" preload="auto" loop></audio>
+<audio id="letterSong" src="second-song.mp3" preload="auto" loop></audio>
 
 <!-- LOGIN -->
 <section id="login" class="page active">
  <div class="card">
   <h1>Welcome Dear Orfa 💖</h1>
-  <p>A Special World Has Been Created Just For You.</p>
-  <p>Enter Our Secret Password 🔐</p>
-  <input id="password" type="password" placeholder="Secret Password">
+  <p>A Special শুধু তোমার জন্যই তৈরি হয়েছে আমাদের এই ছোট্ট পৃথিবী।</p>
+  <p>আমাদের গোপন পাসওয়ার্ড দাও 🔐</p>
+  <input id="password" type="password" placeholder="গোপন পাসওয়ার্ড">
   <br>
-  <button onclick="login()">Unlock My World ❤️</button>
+  <button onclick="login()">আমাদের পৃথিবীতে প্রবেশ করো ❤️</button>
   <p id="error"></p>
  </div>
 </section>
 
 <!-- HOME -->
 <section id="home" class="page">
- <div class="card">
-  <h1>Hello My Dear Orfa 🌸</h1>
-  <img src="orfa.jpg" alt="Orfa"><p class="love-caption">I Really Love You So Much, Orfuuu ❤️🥺</p>
-  <h2>You Are My Favourite Story ❤️</h2>
-  <p>Your Smile Is So Sweet. Your Voice Is So Beautiful.</p>
-  <p>You Are Truly Amazing, Dear! ✨</p>
-  <div class="nav">
-   <button onclick="showPage('letter')">💌 Love Letter</button>
-   <button onclick="showPage('garden')">🌷 Love Garden</button>
-   <button onclick="showPage('memories')">📸 Memories</button>
-   <button onclick="showPage('gift')">🎁 Special Gift</button>
-   <button onclick="showPage('promise')">🤝 Promise</button>
-   <button onclick="showPage('proposal')">💗 Special Question</button>
-   <button onclick="showPage('celebration')">🎉 Celebration</button>
+ <div class="card home-card">
+  <div class="home-sparkle">✦ আমাদের ছোট্ট পৃথিবীতে স্বাগতম ✦</div>
+  <h1>প্রিয় অরফা, তোমাকে স্বাগতম 🌸</h1>
+  <div class="home-photo-frame">
+   <img src="orfa.jpg" alt="Orfa">
   </div>
+  <p class="love-caption">অরফা, তোমাকে অনেক ভালোবাসি ❤️🥺</p>
+  <div class="home-divider">💗 ✨ 💗 ✨ 💗</div>
+  <h2>তুমি আমার সবচেয়ে প্রিয় গল্প ❤️</h2>
+  <p>তোমার হাসি অনেক সুন্দর, তোমার কণ্ঠও ভীষণ মিষ্টি।</p>
+  <p>তুমি সত্যিই অনেক অসাধারণ! ✨</p>
+  <div class="home-welcome">তোমার সঙ্গে কাটানো প্রতিটি মুহূর্তই আমার কাছে সুন্দর স্মৃতি। 🌷</div>
+  <div class="mini-player">
+   <h2>🎵 আমাদের প্রিয় গান</h2>
+   <button onclick="toggleHomeSong('ourSong')" id="ourSongButton">▶ প্রথম গান চালাও</button>
+   <button onclick="toggleHomeSong('letterSong')" id="letterSongButton">▶ দ্বিতীয় গান চালাও</button>
+   <p id="musicStatus">পছন্দের গানটি বেছে নাও 💗</p>
+  </div>
+  <button class="heart-explosion-button" onclick="heartExplosion()">💖 ভালোবাসার বৃষ্টি</button>
+  <h2 class="home-menu-title">Explore Our Little World 💕</h2>
+  <div class="nav">
+   <button onclick="showPage('letter')">💌 ভালোবাসার চিঠি</button>
+   <button onclick="showPage('garden')">🌷 ভালোবাসার বাগান</button>
+   <button onclick="showPage('memories')">📸 আমাদের স্মৃতি</button>
+   <button onclick="showPage('gift')">🎁 বিশেষ উপহার</button>
+   <button onclick="showPage('promise')">🤝 আমাদের প্রতিশ্রুতি</button>
+   <button onclick="showPage('proposal')">💗 একটি বিশেষ প্রশ্ন</button>
+   <button onclick="showPage('celebration')">🎉 আনন্দের মুহূর্ত</button>
+  </div>
+  <div class="home-footer">শাওনের পক্ষ থেকে অনেক যত্নে তৈরি <span>❤️</span></div>
  </div>
 </section>
 
@@ -204,92 +453,162 @@ header{
 <section id="letter" class="page">
  <div class="card">
   <h1>💌 A Letter For You</h1>
-  <p>Dear Orfa,</p>
-  <p>You are a beautiful part of my story. Every little memory with you is special to me.</p>
-  <p>Distance may keep us apart, but the care and respect we share can always bring us closer.</p>
-  <p>Thank you for being a wonderful person in my life.</p>
-  <h2>Always Stay Happy 🌸</h2>
-  <p>From, Shawon ❤️</p>
-  <button onclick="showPage('home')">🏠 Home</button>
+  <p>প্রিয় অরফা,</p>
+  <p>তুমি আমার জীবনের গল্পের খুব সুন্দর একটি অংশ। তোমার সঙ্গে কাটানো প্রতিটি স্মৃতি আমার কাছে বিশেষ।</p>
+  <p>দূরত্ব আমাদের আলাদা রাখতে পারে, কিন্তু যত্ন, সম্মান আর বোঝাপড়া আমাদের কাছাকাছি রাখবে।</p>
+  <p>আমার জীবনের সুন্দর একজন মানুষ হওয়ার জন্য তোমাকে ধন্যবাদ।</p>
+  <h2>সবসময় হাসিখুশি থেকো 🌸</h2>
+  <p>ইতি, তোমার শাওন ❤️</p>
+  <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>\n  </div>
  </div>
 </section>
 
 <!-- GARDEN -->
 <section id="garden" class="page">
  <div class="card">
-  <h1>🌷 Our Little Love Garden</h1>
-  <p>A garden full of flowers, colours and beautiful memories.</p>
+  <h1>🌷 আমাদের ভালোবাসার বাগান</h1>
+  <p>ফুল, রং আর সুন্দর স্মৃতিতে ভরা আমাদের ছোট্ট বাগান।</p>
   <h2>🌸 🌷 🌹 🌻 🌼</h2>
-  <p>May your days always be filled with happiness and beautiful moments.</p>
-  <button onclick="showPage('home')">🏠 Home</button>
+  <p>তোমার প্রতিটি দিন আনন্দ আর সুন্দর মুহূর্তে ভরে উঠুক।</p>
+  <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>
  </div>
 </section>
 
 <!-- MEMORIES -->
 <section id="memories" class="page">
  <div class="card">
-  <h1>📸 Our Beautiful Memories</h1>
-  <p>Every picture tells a little story.</p>
-  <div class="gallery">
-   <img src="memory1.jpg" alt="Memory 1">
-   <img src="memory2.jpg" alt="Memory 2">
-   <img src="memory3.png" alt="Memory 3">
-   <img src="memory4.jpg" alt="Memory 4">
+  <div id="memoriesLock">
+   <h1>🔐 স্মৃতির ঘর</h1>
+   <p>আমাদের স্মৃতিগুলো দেখতে গোপন পাসওয়ার্ড দাও 💗</p>
+   <input id="memoriesPassword" type="password" placeholder="Memories Password">
+   <button onclick="unlockMemories()">🔓 প্রবেশ করো</button>
+   <p id="memoriesError"></p>
   </div>
-  <button onclick="showPage('home')">🏠 Home</button>
+  <div id="memoriesContent" style="display:none">
+   <h1>📸 আমাদের সুন্দর স্মৃতিগুলো</h1>
+   <p>প্রতিটি ছবির পেছনে লুকিয়ে আছে একেকটি গল্প।</p>
+   <div class="gallery">
+    <img src="memory1.jpg" alt="Memory 1">
+    <img src="memory2.jpg" alt="Memory 2">
+    <img src="memory3.png" alt="Memory 3">
+    <img src="memory4.jpg" alt="Memory 4">
+    <img src="memory5.jpg" alt="Memory 5">
+    <img src="memory6.jpg" alt="Memory 6">
+    <img src="memory7.jpg" alt="Memory 7">
+    <img src="memory8.jpg" alt="Memory 8">
+    <img src="shawon-new.webp" alt="Shawon">
+   </div>
+  </div>
+  <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>
  </div>
 </section>
 
 <!-- GIFT -->
 <section id="gift" class="page">
- <div class="card">
-  <h1>🎁 A Little Surprise</h1>
-  <p>Something special is waiting for you!</p>
-  <button onclick="document.getElementById('surprise').style.display='block'">Open Your Gift 🎀</button>
-  <div id="surprise" style="display:none">
-   <h2>💖 A Thousand Smiles For You!</h2>
-   <p>May you always find reasons to smile and dreams to follow.</p>
-   <h1>🌸✨💗✨🌸</h1>
+ <div class="card childhood-gift">
+  <div id="giftLock">
+   <h1>🔐 বিশেষ উপহারের ঘর</h1>
+   <p>তোমার জন্য রাখা উপহারটি দেখতে গোপন পাসওয়ার্ড দাও 🎁</p>
+   <input id="giftPassword" type="password" placeholder="Gift Password">
+   <button onclick="unlockGift()">🎀 উপহার খুলে দেখো</button>
+   <p id="giftError"></p>
   </div>
-  <button onclick="showPage('home')">🏠 Home</button>
+  <div id="giftContent" style="display:none">
+   <h1>🎁 তোমার জন্য বিশেষ উপহার</h1>
+   <p>একটা ছোট্ট স্মৃতির বাক্স খুলে দেখো! 🌸</p>
+   <button onclick="document.getElementById('surprise').style.display='block';this.style.display='none'">🎀 উপহারটি খুলে দেখো</button>
+   <div id="surprise" style="display:none">
+    <h2>🥹 আমাদের ছোট্ট অরফা!</h2>
+    <div class="childhood-frame">
+     <img src="orfa2.jpg" alt="অরফার ছোটবেলার ছবি">
+    </div>
+    <h2>ছোট্ট অরফা থেকে আজকের অরফা ❤️</h2>
+    <p>সময় বদলেছে, বয়স বেড়েছে, কিন্তু এই ছোট্ট ছবির মিষ্টি স্মৃতিটা অমূল্য। 🌷</p>
+    <p>তোমার প্রতিটি দিন সুন্দর হোক, তোমার হাসি কখনো হারিয়ে না যাক। 💗</p>
+    <h1>🌸✨💖✨🌸</h1>
+   </div>
+  </div>
+  <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>
  </div>
 </section>
 
 <!-- PROMISE -->
 <section id="promise" class="page">
  <div class="card">
-  <h1>🤝 My Promise</h1>
-  <p>I promise to respect you, listen to you and always value your feelings.</p>
-  <p>Let's keep our bond full of honesty, kindness and understanding.</p>
-  <h2>Stay Happy Always ❤️</h2>
-  <button onclick="showPage('home')">🏠 Home</button>
+  <h1>🤝 তোমার কাছে আমার প্রতিশ্রুতি</h1>
+  <p>আমি তোমাকে সম্মান করব, তোমার কথা মন দিয়ে শুনব এবং তোমার অনুভূতির মূল্য দেব।</p>
+  <p>আমাদের সম্পর্কটা সততা, মায়া আর বোঝাপড়ায় সুন্দর করে রাখব।</p>
+  <h2>সবসময় ভালো থেকো ❤️</h2>
+  <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>
  </div>
 </section>
 
 <!-- PROPOSAL -->
 <section id="proposal" class="page">
- <div class="card">
-  <h1>💍 A Special Question For You</h1>
-  <h2>Orfa, Will You Marry Me? ❤️</h2>
-  <p>You are a very special part of my story. Let's keep building beautiful memories with love, respect and understanding.</p>
-  <button onclick="document.getElementById('answer').innerText='Thank you for sharing this beautiful moment! 💖'">YES! 💍❤️</button>
+ <div class="card question-card">
+  <h1>💗 একটি বিশেষ প্রশ্ন 💗</h1>
+  <h2>অরফা, তুমি কি আমাকে ভালোবাসো? 🥺❤️</h2>
+  <p>তোমার উত্তর কী? 🌸</p>
+  <div class="answer-buttons">
+   <button onclick="celebrateYes()">হ্যাঁ ❤️</button>
+   <button class="no-answer" onpointerdown="showNoAnswer()">না 🙈</button>
+  </div>
   <p id="answer"></p>
-  <button onclick="showPage('home')">🏠 Home</button>
+  <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>
  </div>
 </section>
 
 <!-- CELEBRATION -->
 <section id="celebration" class="page">
- <div class="card">
-  <h1>🎉 A Little Celebration!</h1>
-  <h2>Shawon + Orfa 💞</h2>
-  <p>Two names, countless memories and many more beautiful moments ahead.</p>
-  <h1>❤️ 🌸 💖 🌷 💗</h1>
-  <button onclick="showPage('home')">🏠 Home</button>
+ <div class="card celebration-card">
+  <div id="celebrationLock"><h1>🔐 গোপন আনন্দের ঘর</h1><p>পাসওয়ার্ড দাও 🖤</p><input id="celebrationPassword" type="password" placeholder="Password"><button onclick="unlockCelebration()">🔓 প্রবেশ করো</button><p id="celebrationError"></p></div><div id="celebrationContent" style="display:none">  <div class="love-cartoon-scene"><span class="love-bear left">🐻</span><span class="made-heart">💗</span><span class="love-bear right">🐰</span></div><h2 class="love-message">I Love You so Much Dear Orfuuu ❤️</h2>
+  <div class="home-sparkle">✦ একটি সুন্দর মুহূর্ত ✦</div>
+  <h1>🎉 আমাদের আনন্দের উৎসব!</h1>
+  <h2>Shawon <span>❤️</span> Orfa</h2>
+  <p>দুটি নাম, অনেক স্মৃতি, আর সামনে অপেক্ষা করছে নতুন নতুন সুন্দর মুহূর্ত। 🌸</p>
+  <div class="celebration-hearts">💗 💖 💕 ❤️ 💞</div>
+  <div id="celebrationMessage">তুমি হাসলে মুহূর্তগুলো আরও সুন্দর হয়ে ওঠে! 🥰</div>
+  <button onclick="startCelebration()">🎊 সারপ্রাইজ দেখো!</button>
+  <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>
  </div>
 </section>
 
-<footer>Made With Care By Shawon ❤️</footer>
+<!-- COLOURFUL BALLOON SURPRISE -->
+<section id="balloonPage" class="page">
+ <div class="surprise-card">
+  <h1>🎈 তোমার জন্য ছোট্ট সারপ্রাইজ 🎀</h1>
+  <p>অরফা, বেলুনগুলোতে টাচ করো! 💗</p>
+  <div class="balloons">
+   <button class="balloon" onclick="popBalloon(0)">🎈</button>
+   <button class="balloon" onclick="popBalloon(1)">🎈</button>
+   <button class="balloon" onclick="popBalloon(2)">🎈</button>
+  </div>
+  <p id="balloonMessage">তোমার জন্য তিনটি ছোট্ট সারপ্রাইজ অপেক্ষা করছে! ✨</p>
+  <button id="balloonNext" onclick="showPage('envelopePage')">বিশেষ চিঠিটি খোলো 💌</button>
+ </div>
+</section>
+
+<!-- MIDNIGHT ENVELOPE SURPRISE -->
+<section id="envelopePage" class="page">
+ <div class="envelope-card">
+  <h1>💌 তোমার জন্য একটি গোপন চিঠি</h1>
+  <p>যত্ন আর ভালোবাসায় মোড়ানো ছোট্ট একটি বার্তা ✨</p>
+  <div class="envelope" onclick="openEnvelope()">💗</div>
+  <p>চিঠি খুলতে খামটিতে টাচ করো 🌸</p>
+  <div id="specialLetter" class="letter-content">
+   <h2>প্রিয় অরফা, 💖</h2>
+   <p>তুমি আমার জীবনের খুব সুন্দর একটি অংশ। তোমার সঙ্গে কথা বলা, হাসি ভাগ করে নেওয়া আর ছোট ছোট মুহূর্তগুলো আমার কাছে অনেক মূল্যবান। ❤️</p>
+   <p>দূরে থাকলেও তোমার জন্য আমার শুভকামনা আর যত্ন সবসময় থাকবে। তোমার স্বপ্নগুলো পূরণ হোক, প্রতিটি দিন সুন্দর কাটুক। 🌸</p>
+   <p>আমাদের প্রতিটি স্মৃতি হোক আরও মধুর, আর আমাদের মাঝে থাকুক সম্মান, বিশ্বাস ও বোঝাপড়া। 💗</p>
+   <h2>সবসময় হাসিখুশি থেকো! 🌷</h2>
+   <p>অনেক যত্নসহ,</p>
+   <h2>তোমার শাওন ❤️</h2>
+   <button onclick="showPage('home')">🏠 মূল পাতায় ফিরে যাও</button>
+  </div>
+ </div>
+</section>
+
+<footer>শাওনের পক্ষ থেকে অনেক যত্নে তৈরি ❤️</footer>
 
 <script>
 function showPage(id){
@@ -297,12 +616,28 @@ function showPage(id){
   p.classList.remove('active');
  });
  document.getElementById(id).classList.add('active');
+
+ if(id==='memories'){
+  decorateLocks();
+  document.getElementById('memoriesLock').style.display='block';
+  document.getElementById('memoriesContent').style.display='none';
+  document.getElementById('memoriesPassword').value='';
+  document.getElementById('memoriesError').innerText='';
+ }
+ if(id==='gift'){
+  decorateLocks();
+  document.getElementById('giftLock').style.display='block';
+  document.getElementById('giftContent').style.display='none';
+  document.getElementById('giftPassword').value='';
+  document.getElementById('giftError').innerText='';
+ }
+ if(id==="celebration"){document.getElementById("celebrationLock").style.display="block";document.getElementById("celebrationContent").style.display="none";document.getElementById("celebrationPassword").value="";document.getElementById("celebrationError").innerText="";}
  window.scrollTo(0,0);
 }
 
 function login(){
- if(document.getElementById('password').value==='orfa1'){
-  showPage('home');
+ if(document.getElementById('password').value==='shawon+orfa'){
+  showPage('balloonPage');
   document.getElementById('error').innerText='';
   const song=document.getElementById('ourSong');
   song.volume=0;
@@ -314,10 +649,10 @@ function login(){
     if(v>=1) clearInterval(fade);
    },200);
   }).catch(function(){
-   document.getElementById('error').innerText='Tap Unlock again to start music 🎵';
+   document.getElementById('error').innerText='গান চালু করতে আবার প্রবেশ বাটনে চাপ দাও 🎵';
   });
  }else{
-  document.getElementById('error').innerText='Wrong Password! Try Again ❤️';
+  document.getElementById('error').innerText='পাসওয়ার্ড ভুল হয়েছে! আবার চেষ্টা করো ❤️';
  }
 }
 
@@ -331,6 +666,493 @@ for(let i=0;i<18;i++){
  h.style.fontSize=(15+Math.random()*15)+'px';
  document.body.appendChild(h);
 }
+let poppedBalloons = 0;
+const balloonMessages = [
+ "তোমার হাসি আমার ছোট্ট পৃথিবীকে সুন্দর করে! 🌸",
+ "তোমার খুশি আমার কাছে অনেক গুরুত্বপূর্ণ! 💗",
+ "তোমার জন্য একগুচ্ছ হাসি আর শুভকামনা! 🥰"
+];
+
+function popBalloon(index){
+ const balloons=document.querySelectorAll('#balloonPage .balloon');
+ const balloon=balloons[index];
+
+ if(!balloon || balloon.classList.contains('popped')) return;
+
+ balloon.classList.add('popped');
+
+ const popup = document.createElement('div');
+ popup.className = 'balloon-pop-message';
+ popup.innerText = balloonMessages[index];
+ const rect = balloon.getBoundingClientRect();
+ popup.style.left = Math.max(10, Math.min(rect.left + rect.width/2 - 125, window.innerWidth - 260)) + 'px';
+ popup.style.top = Math.max(10, rect.top - 65) + 'px';
+ document.getElementById('balloonPage').appendChild(popup);
+ setTimeout(() => popup.remove(), 3000);
+
+ document.getElementById('balloonMessage').innerText = 'আরও একটি সারপ্রাইজ বাকি! ✨';
+ poppedBalloons++;
+
+ if(poppedBalloons===3){
+  document.getElementById('balloonMessage').innerText =
+   'তিনটি সারপ্রাইজই তোমার! এবার চিঠিটা খোলো! 💖';
+  document.getElementById('balloonNext').style.display='inline-block';
+ }
+}
+
+function openEnvelope(){
+ document.getElementById('specialLetter').style.display='block';
+ document.querySelector('#envelopePage .envelope').style.display='none';
+
+ const firstSong = document.getElementById('ourSong');
+ const secondSong = document.getElementById('letterSong');
+
+ firstSong.pause();
+ secondSong.volume = 1;
+ secondSong.currentTime = 0;
+
+ secondSong.play().catch(function(error){
+  document.getElementById('specialLetter').insertAdjacentHTML(
+   'afterbegin',
+   '<p>দ্বিতীয় গান চালু করতে আবার একবার খামে টাচ করো 🎵</p>'
+  );
+ });
+}
+
+
+function toggleHomeSong(id){
+ const first=document.getElementById('ourSong');
+ const second=document.getElementById('letterSong');
+ const chosen=document.getElementById(id);
+ const other=id==='ourSong'?second:first;
+ const button=document.getElementById(id==='ourSong'?'ourSongButton':'letterSongButton');
+ const otherButton=document.getElementById(id==='ourSong'?'letterSongButton':'ourSongButton');
+ const status=document.getElementById('musicStatus');
+ const label=id==='ourSong'?'প্রথম':'দ্বিতীয়';
+ const otherLabel=id==='ourSong'?'দ্বিতীয়':'প্রথম';
+
+ if(!chosen.paused){
+  chosen.pause();
+  button.innerText='▶ '+label+' গান চালাও';
+  status.innerText='গান থামানো হয়েছে 💗';
+  return;
+ }
+ other.pause();
+ otherButton.innerText='▶ '+otherLabel+' গান চালাও';
+ chosen.play().then(()=>{
+  button.innerText='⏸ '+label+' গান থামাও';
+  status.innerText='এখন '+label+' গান বাজছে 🎶';
+ }).catch(()=>{
+  status.innerText='গান চালু করতে আবার বাটনে চাপ দাও 🎵';
+ });
+}
+function startCelebration(){
+ const messages=[
+  'তোমার হাসি আমাদের প্রতিটি মুহূর্তকে সুন্দর করে তোলে! 🌸',
+  'শাওন + অরফা — অনেক সুন্দর স্মৃতির ছোট্ট গল্প! 💖',
+  'তোমার প্রতিটি দিন আনন্দে ভরে উঠুক! 🥰',
+  'আমাদের বন্ধন থাকুক সম্মান, বিশ্বাস আর যত্নে! 💗',
+  'সামনে অপেক্ষা করছে আরও অনেক সুন্দর মুহূর্ত! ✨'
+ ];
+ const box=document.getElementById('celebrationMessage');
+ box.innerText=messages[Math.floor(Math.random()*messages.length)];
+ heartExplosion();
+ const icons=['🎉','🎊','💖','🌸','✨','💕'];
+ for(let i=0;i<55;i++){
+  const item=document.createElement('span');
+  item.className='confetti-piece';
+  item.innerText=icons[i%icons.length];
+  item.style.left=Math.random()*100+'vw';
+  item.style.animationDelay=Math.random()*1.2+'s';
+  item.style.fontSize=(18+Math.random()*18)+'px';
+  document.body.appendChild(item);
+  setTimeout(()=>item.remove(),4500);
+ }
+}
+function heartExplosion(){
+ if(!document.getElementById('loveRainStyle')){
+  const style=document.createElement('style');
+  style.id='loveRainStyle';
+  style.textContent=`
+  .love-rain{
+   position:fixed;bottom:-70px;
+   z-index:99999;pointer-events:none;
+   white-space:nowrap;font-weight:bold;
+   text-shadow:0 0 12px white,0 0 20px #ff55b8;
+   animation:loveRise 4.5s ease-out forwards;
+  }
+  @keyframes loveRise{
+   0%{transform:translateY(0) scale(.5) rotate(-8deg);opacity:0}
+   15%{opacity:1}
+   85%{opacity:1}
+   100%{transform:translateY(-115vh) scale(1.2) rotate(8deg);opacity:0}
+  }`;
+  document.head.appendChild(style);
+ }
+ const messages=[
+  'অনেক ভালোবাসি অরফু 💗',
+  'ভালোবাসি অরফু ❤️',
+  'তুমি অনেক স্পেশাল 🌸',
+  'অনেক অনেক ভালোবাসি 💖',
+  'আমাদের সুন্দর মুহূর্তগুলো ✨',
+  'ভালো থেকো অরফু 🥰'
+ ];
+ for(let i=0;i<35;i++){
+  const item=document.createElement('span');
+  item.className='love-rain';
+  item.innerText=messages[Math.floor(Math.random()*messages.length)];
+  item.style.left=Math.random()*75+'vw';
+  item.style.animationDelay=Math.random()*2+'s';
+  item.style.animationDuration=(4+Math.random()*2)+'s';
+  item.style.fontSize=(15+Math.random()*13)+'px';
+  item.style.color=['#ff168b','#b43cff','#ed3d65','#8d45db'][i%4];
+  document.body.appendChild(item);
+  setTimeout(()=>item.remove(),7500);
+ }
+}
+function celebrateYes(){
+ document.getElementById('answer').innerText='ইয়েএএ! তোমার উত্তর পেয়ে আমার দিনটা সুন্দর হয়ে গেল! ❤️🥹';
+ const icons=['🎉','💖','🌸','✨','💕','🎊'];
+ for(let i=0;i<75;i++){
+  const c=document.createElement('span');
+  c.className='confetti-piece';c.innerText=icons[i%icons.length];
+  c.style.left=Math.random()*100+'vw';
+  c.style.setProperty('--drift',(Math.random()-.5)*220+'px');
+  c.style.animationDelay=Math.random()*.8+'s';
+  c.style.fontSize=(15+Math.random()*22)+'px';
+  document.body.appendChild(c);setTimeout(()=>c.remove(),4000);
+ }
+}
+function showNoAnswer(){
+ const b=document.querySelector('#proposal .no-answer');
+ const card=document.querySelector('#proposal .question-card');
+ if(!b||!card)return;
+ b.style.position='relative';
+ b.style.left=(Math.random()*160-80)+'px';
+ b.style.top=(Math.random()*100-50)+'px';
+}
 </script>
 </body>
 </html>
+
+<style>
+.celebration-card{
+ background:linear-gradient(145deg,#fff0f8,#f2e8ff,#e5f7ff);
+ border:2px solid #ffc4e5;
+ box-shadow:0 0 30px #ed8acb88;
+ animation:celebrationGlow 3s infinite alternate;
+}
+.celebration-card h1{
+ color:#e34b9b;
+ text-shadow:0 0 12px #ffaddb;
+}
+.celebration-card h2{
+ color:#9953cf;
+ margin:20px;
+ font-size:28px;
+}
+.celebration-card p{
+ line-height:1.9;
+ margin:18px 0;
+}
+.celebration-hearts{
+ font-size:28px;
+ margin:22px 0;
+ animation:heartBeat 1.2s infinite;
+}
+#celebrationMessage{
+ background:#ffffffbb;
+ padding:18px;
+ border-radius:18px;
+ color:#a13d91;
+ font-size:18px;
+ margin:20px 0;
+ min-height:65px;
+}
+.celebration-card button{
+ margin:9px;
+ padding:13px 20px;
+ border:0;
+ border-radius:25px;
+ color:white;
+ font-weight:bold;
+ background:linear-gradient(100deg,#ff55a5,#a66bff,#45bfff);
+ box-shadow:0 5px 15px #d77bc977;
+}
+@keyframes celebrationGlow{
+ from{box-shadow:0 0 15px #ed8acb66}
+ to{box-shadow:0 0 35px #a66bff99}
+}
+@keyframes heartBeat{
+ 50%{transform:scale(1.15)}
+}
+</style>
+
+<style>
+#memoriesLock,#giftLock{
+ position:relative;
+ overflow:hidden;
+ padding:28px 18px;
+ margin:15px 0;
+ border-radius:28px;
+ background:linear-gradient(135deg,#ffb6df,#d8b5ff,#a8dcff,#ffc6e9);
+ background-size:300% 300%;
+ animation:lockGradient 7s ease infinite;
+ box-shadow:0 0 30px #e879c788;
+ border:2px solid #ffffffaa;
+}
+#memoriesLock h1,#giftLock h1{
+ color:#a32b91;
+ text-shadow:0 0 12px #fff;
+ animation:lockTitle 2s infinite alternate;
+}
+#memoriesLock p,#giftLock p{
+ color:#783c91;
+ line-height:1.8;
+}
+#memoriesLock input,#giftLock input{
+ width:90%;
+ max-width:320px;
+ padding:15px;
+ margin:15px auto;
+ border:2px solid #fff;
+ border-radius:18px;
+ outline:none;
+ background:#ffffffdd;
+ color:#873b9c;
+ text-align:center;
+ box-shadow:0 0 15px #ffffff;
+}
+#memoriesLock button,#giftLock button{
+ display:inline-block;
+ margin:10px;
+ padding:13px 24px;
+ border:2px solid #ffffffaa;
+ border-radius:30px;
+ color:white;
+ font-weight:bold;
+ background:linear-gradient(100deg,#ff3f9e,#a34dff,#398eff);
+ box-shadow:0 0 20px #d34dff99;
+ transition:transform .3s;
+}
+#memoriesLock button:active,#giftLock button:active{
+ transform:scale(.92);
+}
+#memoriesError,#giftError{
+ color:#b00055!important;
+ font-weight:bold;
+}
+@keyframes lockGradient{
+ 0%{background-position:0% 50%}
+ 50%{background-position:100% 50%}
+ 100%{background-position:0% 50%}
+}
+@keyframes lockTitle{
+ from{text-shadow:0 0 5px white}
+ to{text-shadow:0 0 20px white,0 0 30px #ff42b5}
+}
+</style>
+
+
+<style>
+.lock-heart{
+ position:absolute;
+ pointer-events:none;
+ opacity:.7;
+ animation:lockFloat 5s linear infinite;
+ z-index:0;
+}
+#memoriesLock>*,#giftLock>*{
+ position:relative;
+ z-index:1;
+}
+@keyframes lockFloat{
+ 0%{transform:translateY(35px) rotate(0deg);opacity:0}
+ 20%{opacity:.8}
+ 100%{transform:translateY(-180px) rotate(360deg);opacity:0}
+}
+.lock-shake{
+ animation:lockShake .4s ease;
+}
+@keyframes lockShake{
+ 0%,100%{transform:translateX(0)}
+ 25%{transform:translateX(-9px)}
+ 50%{transform:translateX(9px)}
+ 75%{transform:translateX(-6px)}
+}
+</style>
+
+<script>
+function decorateLocks(){
+ ['memoriesLock','giftLock'].forEach(function(id){
+  const box=document.getElementById(id);
+  if(box.dataset.decorated)return;
+  box.dataset.decorated='yes';
+  for(let i=0;i<12;i++){
+   const heart=document.createElement('span');
+   heart.className='lock-heart';
+   heart.innerText=['💗','💖','✨','🌸'][i%4];
+   heart.style.left=Math.random()*90+'%';
+   heart.style.bottom='-25px';
+   heart.style.fontSize=(16+Math.random()*15)+'px';
+   heart.style.animationDelay=Math.random()*5+'s';
+   box.appendChild(heart);
+  }
+ }
+});
+</script>
+
+
+
+<script>
+function unlockMemories(){
+ const input=document.getElementById('memoriesPassword');
+ const box=document.getElementById('memoriesLock');
+ if(input.value==='orfuuu12'){
+  box.style.display='none';
+  document.getElementById('memoriesContent').style.display='block';
+ }else{
+  document.getElementById('memoriesError').innerText='ভুল পাসওয়ার্ড! আবার চেষ্টা করো 💗';
+  box.classList.remove('lock-shake');
+  void box.offsetWidth;
+  box.classList.add('lock-shake');
+ }
+}
+
+function unlockGift(){
+ const input=document.getElementById('giftPassword');
+ const box=document.getElementById('giftLock');
+ if(input.value==='shanu+orfuu23'){
+  box.style.display='none';
+  document.getElementById('giftContent').style.display='block';
+ }else{
+  document.getElementById('giftError').innerText='ভুল পাসওয়ার্ড! আবার চেষ্টা করো 🎁';
+  box.classList.remove('lock-shake');
+  void box.offsetWidth;
+  box.classList.add('lock-shake');
+ }
+}
+</script>
+
+
+<style>
+.gallery img{
+ position:relative;
+ border:3px solid transparent;
+ border-radius:18px;
+ padding:3px;
+ background:linear-gradient(135deg,#ff38b8,#8b42ff,#28c9ff,#ff38b8);
+ background-size:300% 300%;
+ animation:photoGlow 4s linear infinite;
+ box-shadow:0 0 12px #ff38b899,0 0 22px #8b42ff77;
+ transition:transform .35s,box-shadow .35s;
+}
+.gallery img:hover{
+ transform:scale(1.04);
+ box-shadow:0 0 20px #ff38b8,0 0 35px #28c9ff;
+}
+@keyframes photoGlow{
+ 0%{background-position:0% 50%;filter:hue-rotate(0deg)}
+ 50%{background-position:100% 50%;filter:hue-rotate(90deg)}
+ 100%{background-position:0% 50%;filter:hue-rotate(360deg)}
+}
+</style>
+
+<script>
+function unlockCelebration(){
+ const input=document.getElementById('celebrationPassword');
+ const lock=document.getElementById('celebrationLock');
+ if(input.value==='Orfaa52'){
+  lock.style.display='none';
+  document.getElementById('celebrationContent').style.display='block';
+ }else{
+  document.getElementById('celebrationError').innerText='ভুল পাসওয়ার্ড! আবার চেষ্টা করো 🖤';
+ }
+}
+</script>
+
+<style>
+#celebration .celebration-card{
+ background:linear-gradient(145deg,#080510,#180b27,#090512)!important;
+ color:#fff!important;
+ border:1px solid #b44cff;
+ box-shadow:0 0 20px #a020f077,0 0 40px #ff35b855;
+}
+#celebrationContent h1{
+ color:#ff70d5;
+ text-shadow:0 0 12px #ff35c8;
+}
+#celebrationContent h2{
+ color:#c78aff;
+ text-shadow:0 0 12px #a020f0;
+}
+#celebrationContent p{
+ color:#f5dfff;
+}
+#celebrationLock{
+ padding:25px 12px;
+ background:#10091c;
+ border:1px solid #bd55ff;
+ border-radius:20px;
+ box-shadow:0 0 20px #a020f088;
+}
+#celebrationLock h1{
+ color:#ff70d5;
+}
+#celebrationLock input{
+ background:#21132e;
+ color:white;
+ border:1px solid #d45aff;
+}
+</style>
+
+<style>
+.love-cartoon-scene{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:12px;
+ margin:35px auto 20px;
+ position:relative;
+ overflow:hidden;
+ min-height:130px;
+}
+.love-bear{
+ font-size:65px;
+ display:inline-block;
+}
+.love-bear.left{
+ animation:cartoonLeft 2s ease-out forwards;
+}
+.love-bear.right{
+ animation:cartoonRight 2s ease-out forwards;
+}
+.made-heart{
+ font-size:0;
+ animation:heartForm 2s 1.5s ease-out forwards;
+}
+@keyframes cartoonLeft{
+ from{transform:translateX(-150px)}
+ to{transform:translateX(12px)}
+}
+@keyframes cartoonRight{
+ from{transform:translateX(150px)}
+ to{transform:translateX(-12px)}
+}
+@keyframes heartForm{
+ 0%{font-size:0;transform:scale(0)}
+ 70%{font-size:75px;transform:scale(1.4)}
+ 100%{font-size:65px;transform:scale(1)}
+}
+.love-message{
+ color:#ff75d5!important;
+ font-size:23px;
+ text-align:center;
+ text-shadow:0 0 10px #ff36c8,0 0 25px #a020f0;
+ animation:messageGlow 2s infinite alternate;
+}
+@keyframes messageGlow{
+ from{text-shadow:0 0 8px #ff36c8}
+ to{text-shadow:0 0 18px #ff36c8,0 0 35px #a020f0}
+}
+</style>
