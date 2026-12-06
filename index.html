@@ -898,7 +898,7 @@ function togglePasswordVisibility(id,button){
  const originalShowPage=window.showPage;
  window.showPage=function(id){
   originalShowPage(id);
-  if(id==="universe"){createCosmicStars();document.getElementById("universe").style.display="block";}
+  if(id==="universe"){createCosmicStars();}
   const hidden=["login"].includes(id);
   document.getElementById("liquidDock").style.display=hidden?"none":"flex";
   document.querySelectorAll(".liquid-dock [data-page]").forEach(function(b){
